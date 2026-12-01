@@ -348,7 +348,7 @@ public class MultiverseClientGameTest implements FabricClientGameTest {
             "honey", Set.of("bee"),
             "magma", Set.of("strider", "magma_cube", "blaze", "zombified_piglin"),  // piglins only ride striders
             "mushroom", Set.of("mooshroom"),
-            "warden", Set.of("warden"),
+            "warden", Set.of(),
             "frozen", Set.of("stray", "polar_bear", "rabbit"),
             "crystal", Set.of("glow_squid"),
             "slime", Set.of("slime", "frog"));

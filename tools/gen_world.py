@@ -571,7 +571,7 @@ def define_biomes():
           spawners=mush_spawn, particles=realm_ambient_particles("minecraft:glow", 0.002))
 
     # ------------------------- Warden
-    ward_spawn = {"monster": [(mob("sculk_stalker"), 60, 1, 3), ("minecraft:warden", 2, 1, 1)]}
+    ward_spawn = {"monster": [(mob("sculk_stalker"), 60, 2, 4)]}
     wm = "minecraft:music.overworld.deep_dark"
     sculk_feats = ores("ore_echo", "ore_abyssal", "ore_sculk") + [
         ("underground_decoration", "minecraft:sculk_vein"), ("underground_decoration", "minecraft:sculk_patch_deep_dark"),
