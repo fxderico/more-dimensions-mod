@@ -65,7 +65,7 @@ public final class ModEntities {
                 CrystalBeetleEntity.createAttributes());
         add("jelly_hopper", EntityType.Builder.create(JellyHopperEntity::new, SpawnGroup.MONSTER).dimensions(0.9F, 0.8F).maxTrackingRange(8),
                 JellyHopperEntity.createAttributes());
-        add("nectar_wasp", EntityType.Builder.create(NectarWaspEntity::new, SpawnGroup.CREATURE).dimensions(0.7F, 0.7F).maxTrackingRange(8),
+        add("nectar_wasp", EntityType.Builder.create(NectarWaspEntity::new, SpawnGroup.MONSTER).dimensions(0.7F, 0.7F).maxTrackingRange(8),
                 NectarWaspEntity.createAttributes());
         add("glow_stag", EntityType.Builder.create(GlowStagEntity::new, SpawnGroup.CREATURE).dimensions(0.9F, 1.7F).maxTrackingRange(10),
                 GlowStagEntity.createAttributes());

@@ -1,0 +1,76 @@
+{
+  "attributes": {
+    "minecraft:visual/sky_color": "#a0f0b8",
+    "minecraft:visual/fog_color": "#60c080",
+    "minecraft:audio/background_music": {
+      "default": {
+        "min_delay": 12000,
+        "max_delay": 24000,
+        "sound": "minecraft:music.overworld.stony_peaks"
+      }
+    }
+  },
+  "carvers": [
+    "minecraft:cave",
+    "minecraft:cave_extra_underground",
+    "minecraft:canyon"
+  ],
+  "downfall": 0.4,
+  "effects": {
+    "water_color": "#3f76e4",
+    "foliage_color": "#a0f0b8",
+    "grass_color": "#a0f0b8"
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "multiverse:ore_emerald_veins",
+      "multiverse:ore_emerald_pockets"
+    ],
+    [
+      "multiverse:emerald_bricks_blobs"
+    ],
+    [],
+    [],
+    []
+  ],
+  "has_precipitation": true,
+  "spawn_costs": {},
+  "spawners": {
+    "monster": [
+      {
+        "type": "multiverse:jelly_hopper",
+        "weight": 30,
+        "minCount": 2,
+        "maxCount": 3
+      },
+      {
+        "type": "multiverse:sporeling",
+        "weight": 30,
+        "minCount": 2,
+        "maxCount": 3
+      }
+    ],
+    "creature": [
+      {
+        "type": "multiverse:glow_stag",
+        "weight": 12,
+        "minCount": 2,
+        "maxCount": 4
+      }
+    ],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "temperature": 0.6,
+  "creature_spawn_probability": 0.35
+}

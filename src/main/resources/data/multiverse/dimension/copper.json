@@ -1,0 +1,42 @@
+{
+  "type": "multiverse:copper",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "multiverse:copper",
+    "biome_source": {
+      "type": "minecraft:multi_noise",
+      "biomes": [
+        {
+          "biome": "multiverse:copper_lands",
+          "parameters": {
+            "temperature": [
+              -1,
+              1
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "continentalness": [
+              -1.2,
+              1.2
+            ],
+            "erosion": [
+              -1.2,
+              1.2
+            ],
+            "depth": [
+              -1.2,
+              1.2
+            ],
+            "weirdness": [
+              -1.2,
+              1.2
+            ],
+            "offset": 0.0
+          }
+        }
+      ]
+    }
+  }
+}

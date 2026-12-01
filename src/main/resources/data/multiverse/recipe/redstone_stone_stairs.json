@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": "multiverse:redstone_stone"
+  },
+  "result": {
+    "id": "multiverse:redstone_stone_stairs",
+    "count": 4
+  }
+}

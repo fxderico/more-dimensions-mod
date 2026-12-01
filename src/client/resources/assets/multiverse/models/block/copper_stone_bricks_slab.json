@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "multiverse:block/copper_stone_bricks",
+    "side": "multiverse:block/copper_stone_bricks",
+    "top": "multiverse:block/copper_stone_bricks"
+  }
+}

@@ -633,6 +633,28 @@ def define_biomes():
 # ---------------------------------------------------------------------------
 # dimensions
 # ---------------------------------------------------------------------------
+ORE_NOISE = {}
+
+
+def define_ore_realms():
+    """One dimension per ore: rolling stone country packed with that ore and pockets of its block."""
+    for oid, _name, frames, ore_block, color, _portal, sky, fog, mobs_ in spec.ORE_REALMS:
+        TYPES[oid] = overworld_type(ambient_light=0.05, attributes={
+            "minecraft:visual/sky_color": sky, "minecraft:visual/fog_color": fog, "minecraft:visual/cloud_color": "#ccffffff"})
+        stone = f"{oid}_stone"
+        ore(f"ore_{oid}_veins", vst(ore_block), stone, 17, 36, A(-60), A(200), trapezoid=True)
+        ore(f"ore_{oid}_pockets", vst(frames[0]), stone, 5, 2, A(-60), A(120), rarity=4)
+        blob(f"{oid}_bricks_blobs", st(f"{oid}_stone_bricks"), stone, 14, 2, A(-60), A(120), rarity=3)
+        entries = {cat: [(mob(m), w, lo, hi) for m, w, lo, hi in lst] for cat, lst in mobs_.items()}
+        biome(f"{oid}_lands", 0.6, 0.4, sky=sky, fog=fog, water="#3f76e4", foliage=sky, grass=sky,
+              music="minecraft:music.overworld.stony_peaks",
+              features=ores(f"ore_{oid}_veins", f"ore_{oid}_pockets") + [("underground_decoration", feature_ref(f"{oid}_bricks_blobs"))],
+              spawners=entries, spawn_prob=0.35)
+        rule = surface_rule([([f"{oid}_lands"], floor_rule(st(stone), st(stone), depth_water=False))], None)
+        ns = noise_settings("overworld", st(stone), rule, aquifers_enabled=False, ore_veins_enabled=False, sea_level=-64)
+        ORE_NOISE[oid] = (ns, multi_noise([mn(f"{oid}_lands", rng(-1, 1), rng(-1, 1))]))
+
+
 def rng(lo, hi):
     return [lo, hi]
 
@@ -711,12 +733,14 @@ def build_dimensions():
     out["slime"] = (ns, multi_noise([
         mn("gel_marsh", rng(-1, -0.2), rng(-1, 1)), mn("jelly_hills", rng(-0.2, 0.4), rng(-1, 1)),
         mn("bouncy_bog", rng(0.4, 1), rng(-1, 1))]))
+    out.update(ORE_NOISE)
     return out
 
 
 def run():
     define_features()
     define_biomes()
+    define_ore_realms()
     for realm, t in TYPES.items():
         wjson(DATA / f"dimension_type/{realm}.json", t)
     for realm, (ns, source) in build_dimensions().items():

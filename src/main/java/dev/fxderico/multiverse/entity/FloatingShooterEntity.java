@@ -66,6 +66,8 @@ public abstract class FloatingShooterEntity extends HostileEntity {
     private static final class HoverGoal extends Goal {
         private final FloatingShooterEntity zephyr;
         private int cooldown;
+        private int idleTicks;
+        private Vec3d destination;
 
         HoverGoal(FloatingShooterEntity zephyr) {
             this.zephyr = zephyr;
@@ -78,17 +80,31 @@ public abstract class FloatingShooterEntity extends HostileEntity {
         }
 
         @Override
+        public void start() {
+            cooldown = 0;
+            destination = null;
+            idleTicks = 80 + zephyr.getRandom().nextInt(80);
+        }
+
+        /** Without a target the default would re-roll the 1 in 40 chance every tick and the mob would hardly ever drift. */
+        @Override
+        public boolean shouldContinue() {
+            return zephyr.getTarget() != null || --idleTicks > 0;
+        }
+
+        /** A flight move control only moves for one tick per call, so the destination has to be re-sent every tick. */
+        @Override
         public void tick() {
-            if (--cooldown > 0) {
-                return;
+            if (--cooldown <= 0 || destination == null) {
+                cooldown = 20 + zephyr.getRandom().nextInt(20);
+                LivingEntity target = zephyr.getTarget();
+                Vec3d anchor = target != null ? target.getEntityPos().add(0, 4, 0) : zephyr.getEntityPos();
+                double angle = zephyr.getRandom().nextDouble() * Math.PI * 2;
+                double radius = target != null ? 7 + zephyr.getRandom().nextInt(5) : 6;
+                destination = new Vec3d(anchor.x + Math.cos(angle) * radius, anchor.y + zephyr.getRandom().nextInt(4) - (target == null ? 1 : 0),
+                        anchor.z + Math.sin(angle) * radius);
             }
-            cooldown = 20 + zephyr.getRandom().nextInt(20);
-            LivingEntity target = zephyr.getTarget();
-            Vec3d anchor = target != null ? target.getEntityPos().add(0, 4, 0) : zephyr.getEntityPos();
-            double angle = zephyr.getRandom().nextDouble() * Math.PI * 2;
-            double radius = target != null ? 7 + zephyr.getRandom().nextInt(5) : 6;
-            zephyr.getMoveControl().moveTo(anchor.x + Math.cos(angle) * radius, anchor.y + zephyr.getRandom().nextInt(4),
-                    anchor.z + Math.sin(angle) * radius, 1.0);
+            zephyr.getMoveControl().moveTo(destination.x, destination.y, destination.z, 1.0);
         }
     }
 

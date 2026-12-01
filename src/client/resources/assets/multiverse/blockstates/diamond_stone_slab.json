@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "multiverse:block/diamond_stone_slab"
+    },
+    "type=top": {
+      "model": "multiverse:block/diamond_stone_slab_top"
+    },
+    "type=double": {
+      "model": "multiverse:block/diamond_stone"
+    }
+  }
+}

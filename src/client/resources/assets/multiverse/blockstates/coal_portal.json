@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "multiverse:block/coal_portal_ns"
+    },
+    "axis=z": {
+      "model": "multiverse:block/coal_portal_ew"
+    }
+  }
+}

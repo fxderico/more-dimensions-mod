@@ -7,11 +7,9 @@ import dev.fxderico.multiverse.registry.ModPortals;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
-import java.util.Map;
 import java.util.Optional;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
-import net.minecraft.block.Blocks;
 import net.minecraft.registry.RegistryKey;
 import net.minecraft.registry.RegistryKeys;
 import net.minecraft.registry.tag.TagKey;
@@ -23,31 +21,20 @@ import net.minecraft.world.World;
 public final class Realm {
     private static final List<Realm> ALL = new ArrayList<>();
 
-    /** Block used when a portal has to be generated in the destination. */
-    private static final Map<String, Block> DEFAULT_FRAME = Map.of(
-            "aether", Blocks.GLOWSTONE,
-            "honey", Blocks.HONEY_BLOCK,
-            "magma", Blocks.MAGMA_BLOCK,
-            "mushroom", Blocks.RED_MUSHROOM_BLOCK,
-            "warden", Blocks.SCULK,
-            "frozen", Blocks.PACKED_ICE,
-            "crystal", Blocks.AMETHYST_BLOCK,
-            "slime", Blocks.SLIME_BLOCK);
-
     private final String id;
     private final String displayName;
     private final RegistryKey<World> worldKey;
     private final TagKey<Block> frameTag;
-    private final Block defaultFrame;
+    private final Identifier defaultFrameId;
     private final Identifier baseBlockId;
     private final int particleColor;
 
-    private Realm(String id, String displayName, String base, int color) {
+    private Realm(String id, String displayName, String base, int color, String defaultFrame) {
         this.id = id;
         this.displayName = displayName;
         this.worldKey = RegistryKey.of(RegistryKeys.WORLD, Multiverse.id(id));
         this.frameTag = TagKey.of(RegistryKeys.BLOCK, Multiverse.id("frames/" + id));
-        this.defaultFrame = DEFAULT_FRAME.get(id);
+        this.defaultFrameId = Identifier.of(defaultFrame);
         this.baseBlockId = Identifier.of(base);
         this.particleColor = color;
     }
@@ -57,7 +44,7 @@ public final class Realm {
             return;
         }
         for (Manifest.RealmEntry e : Manifest.realms()) {
-            ALL.add(new Realm(e.id(), e.name(), e.base(), e.color()));
+            ALL.add(new Realm(e.id(), e.name(), e.base(), e.color(), e.defaultFrame()));
         }
     }
 
@@ -102,7 +89,7 @@ public final class Realm {
     }
 
     public Block defaultFrame() {
-        return defaultFrame;
+        return net.minecraft.registry.Registries.BLOCK.get(defaultFrameId);
     }
 
     public Block portalBlock() {

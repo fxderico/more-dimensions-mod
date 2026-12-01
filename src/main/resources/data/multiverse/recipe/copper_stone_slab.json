@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": "multiverse:copper_stone"
+  },
+  "result": {
+    "id": "multiverse:copper_stone_slab",
+    "count": 6
+  }
+}

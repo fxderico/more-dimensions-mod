@@ -1,0 +1,69 @@
+{
+  "attributes": {
+    "minecraft:visual/sky_color": "#a0a0a8",
+    "minecraft:visual/fog_color": "#7a7a80",
+    "minecraft:audio/background_music": {
+      "default": {
+        "min_delay": 12000,
+        "max_delay": 24000,
+        "sound": "minecraft:music.overworld.stony_peaks"
+      }
+    }
+  },
+  "carvers": [
+    "minecraft:cave",
+    "minecraft:cave_extra_underground",
+    "minecraft:canyon"
+  ],
+  "downfall": 0.4,
+  "effects": {
+    "water_color": "#3f76e4",
+    "foliage_color": "#a0a0a8",
+    "grass_color": "#a0a0a8"
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "multiverse:ore_coal_veins",
+      "multiverse:ore_coal_pockets"
+    ],
+    [
+      "multiverse:coal_bricks_blobs"
+    ],
+    [],
+    [],
+    []
+  ],
+  "has_precipitation": true,
+  "spawn_costs": {},
+  "spawners": {
+    "monster": [
+      {
+        "type": "multiverse:magma_hound",
+        "weight": 40,
+        "minCount": 2,
+        "maxCount": 3
+      },
+      {
+        "type": "multiverse:crystal_beetle",
+        "weight": 20,
+        "minCount": 1,
+        "maxCount": 2
+      }
+    ],
+    "creature": [],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "temperature": 0.6,
+  "creature_spawn_probability": 0.35
+}

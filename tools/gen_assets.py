@@ -166,7 +166,7 @@ def variants(model, **rot):
 
 
 def has_slab_stairs(b):
-    return b["kind"] in ("bricks", "comb", "planks", "polished") or b["id"] in ("cloudstone", "honey_stone", "volcanic_rock",
+    return b.get("slab") or b["kind"] in ("bricks", "comb", "planks", "polished") or b["id"] in ("cloudstone", "honey_stone", "volcanic_rock",
                                                                   "magma_stone", "mycelium_stone", "sculkstone",
                                                                   "froststone", "prism_stone", "jelly_stone")
 
@@ -523,8 +523,8 @@ def gen_manifest():
         blocks.append({"id": b["id"], "kind": b["kind"], "light": b.get("light", 0), "stairs_slab": has_slab_stairs(b),
                        "drop": b.get("drop")})
     items = [t["id"] for t in spec.ITEMS]
-    realms = [{"id": r["id"], "name": r["name"], "base": r["base"], "color": int(r["portal"][0].lstrip("#"), 16)}
-              for r in spec.REALMS]
+    realms = [{"id": r["id"], "name": r["name"], "base": r["base"], "color": int(r["portal"][0].lstrip("#"), 16),
+               "default_frame": "minecraft:" + r.get("default_frame", r["frame"][0])} for r in spec.REALMS]
     mobs_ = [m["id"] for m in spec.MOBS]
     wjson(ROOT / "src/main/resources/multiverse_manifest.json", {"blocks": blocks, "items": items, "realms": realms, "mobs": mobs_})
 

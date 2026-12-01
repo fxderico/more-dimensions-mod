@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "multiverse:blocks/redstone_stone_bricks_stairs",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "multiverse:redstone_stone_bricks_stairs"
+        }
+      ]
+    }
+  ]
+}

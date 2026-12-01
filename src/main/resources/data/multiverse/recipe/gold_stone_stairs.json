@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": "multiverse:gold_stone"
+  },
+  "result": {
+    "id": "multiverse:gold_stone_stairs",
+    "count": 4
+  }
+}

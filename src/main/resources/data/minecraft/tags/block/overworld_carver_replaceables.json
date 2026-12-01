@@ -26,6 +26,14 @@
     "multiverse:prism_ore",
     "multiverse:jelly_stone",
     "multiverse:gel_soil",
-    "multiverse:gloop_ore"
+    "multiverse:gloop_ore",
+    "multiverse:coal_stone",
+    "multiverse:iron_stone",
+    "multiverse:copper_stone",
+    "multiverse:gold_stone",
+    "multiverse:redstone_stone",
+    "multiverse:lapis_stone",
+    "multiverse:diamond_stone",
+    "multiverse:emerald_stone"
   ]
 }

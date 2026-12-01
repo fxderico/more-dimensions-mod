@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "multiverse:block/lapis_stone_slab"
+    },
+    "type=top": {
+      "model": "multiverse:block/lapis_stone_slab_top"
+    },
+    "type=double": {
+      "model": "multiverse:block/lapis_stone"
+    }
+  }
+}

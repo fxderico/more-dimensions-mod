@@ -12,7 +12,7 @@ FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 
 GROUP_OF = {}
-order = ["aether", "honey", "magma", "mushroom", "warden", "frozen", "crystal", "slime"]
+order = [r["id"] for r in spec.REALMS]
 hints = {
     "sky_": "aether", "cloud": "aether", "azure_": "aether", "golden_": "aether", "zenith_": "aether",
     "honey": "honey", "amber": "honey", "nectar": "honey", "hive_": "honey",

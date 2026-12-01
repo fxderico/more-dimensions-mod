@@ -30,6 +30,22 @@
     "multiverse:polished_sculkstone_slab",
     "multiverse:polished_froststone_slab",
     "multiverse:polished_prism_stone_slab",
-    "multiverse:polished_jelly_stone_slab"
+    "multiverse:polished_jelly_stone_slab",
+    "multiverse:coal_stone_slab",
+    "multiverse:coal_stone_bricks_slab",
+    "multiverse:iron_stone_slab",
+    "multiverse:iron_stone_bricks_slab",
+    "multiverse:copper_stone_slab",
+    "multiverse:copper_stone_bricks_slab",
+    "multiverse:gold_stone_slab",
+    "multiverse:gold_stone_bricks_slab",
+    "multiverse:redstone_stone_slab",
+    "multiverse:redstone_stone_bricks_slab",
+    "multiverse:lapis_stone_slab",
+    "multiverse:lapis_stone_bricks_slab",
+    "multiverse:diamond_stone_slab",
+    "multiverse:diamond_stone_bricks_slab",
+    "multiverse:emerald_stone_slab",
+    "multiverse:emerald_stone_bricks_slab"
   ]
 }

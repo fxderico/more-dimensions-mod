@@ -1,0 +1,83 @@
+{
+  "attributes": {
+    "minecraft:visual/sky_color": "#a0f0f0",
+    "minecraft:visual/fog_color": "#70d8d0",
+    "minecraft:audio/background_music": {
+      "default": {
+        "min_delay": 12000,
+        "max_delay": 24000,
+        "sound": "minecraft:music.overworld.stony_peaks"
+      }
+    }
+  },
+  "carvers": [
+    "minecraft:cave",
+    "minecraft:cave_extra_underground",
+    "minecraft:canyon"
+  ],
+  "downfall": 0.4,
+  "effects": {
+    "water_color": "#3f76e4",
+    "foliage_color": "#a0f0f0",
+    "grass_color": "#a0f0f0"
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "multiverse:ore_diamond_veins",
+      "multiverse:ore_diamond_pockets"
+    ],
+    [
+      "multiverse:diamond_bricks_blobs"
+    ],
+    [],
+    [],
+    []
+  ],
+  "has_precipitation": true,
+  "spawn_costs": {},
+  "spawners": {
+    "monster": [
+      {
+        "type": "multiverse:frost_yeti",
+        "weight": 25,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "multiverse:crystal_beetle",
+        "weight": 30,
+        "minCount": 2,
+        "maxCount": 3
+      }
+    ],
+    "creature": [
+      {
+        "type": "multiverse:frost_hare",
+        "weight": 12,
+        "minCount": 2,
+        "maxCount": 3
+      }
+    ],
+    "ambient": [
+      {
+        "type": "multiverse:prism_moth",
+        "weight": 10,
+        "minCount": 3,
+        "maxCount": 5
+      }
+    ],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "temperature": 0.6,
+  "creature_spawn_probability": 0.35
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "multiverse:block/coal_stone",
+    "side": "multiverse:block/coal_stone",
+    "top": "multiverse:block/coal_stone"
+  }
+}

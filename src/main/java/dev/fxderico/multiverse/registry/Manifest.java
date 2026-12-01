@@ -14,7 +14,7 @@ public final class Manifest {
     public record BlockEntry(String id, String kind, int light, boolean stairsSlab, String drop) {
     }
 
-    public record RealmEntry(String id, String name, String base, int color) {
+    public record RealmEntry(String id, String name, String base, int color, String defaultFrame) {
     }
 
     private static final List<BlockEntry> BLOCKS = new ArrayList<>();
@@ -45,7 +45,7 @@ public final class Manifest {
             root.getAsJsonArray("realms").forEach(e -> {
                 JsonObject o = e.getAsJsonObject();
                 REALMS.add(new RealmEntry(o.get("id").getAsString(), o.get("name").getAsString(), o.get("base").getAsString(),
-                        o.get("color").getAsInt()));
+                        o.get("color").getAsInt(), o.get("default_frame").getAsString()));
             });
         } catch (IOException e) {
             throw new IllegalStateException("Could not read the Multiverse manifest", e);

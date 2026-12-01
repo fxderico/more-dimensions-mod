@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "multiverse:block/iron_stone_bricks_slab"
+    },
+    "type=top": {
+      "model": "multiverse:block/iron_stone_bricks_slab_top"
+    },
+    "type=double": {
+      "model": "multiverse:block/iron_stone_bricks"
+    }
+  }
+}

@@ -51,6 +51,8 @@ import net.minecraft.world.poi.PointOfInterestStorage;
 public class MultiverseClientGameTest implements FabricClientGameTest {
     private static final List<String> CHAIN = List.of("honey", "magma", "frozen", "warden", "mushroom");
     private static final List<String> SECOND_CHAIN = List.of("crystal", "slime");
+    private static final List<String> ORE_CHAIN_A = List.of("coal", "iron", "copper", "gold");
+    private static final List<String> ORE_CHAIN_B = List.of("redstone", "lapis", "diamond", "emerald");
     private static final int DIAMONDS = 7;
     private static TestClientWorldContext clientWorld;
 
@@ -77,6 +79,8 @@ public class MultiverseClientGameTest implements FabricClientGameTest {
 
             fallOutOfTheAether(context, server);
             runChain(context, server, SECOND_CHAIN, null);
+            runChain(context, server, ORE_CHAIN_A, null);
+            runChain(context, server, ORE_CHAIN_B, null);
 
             server.runOnServer(srv -> {
                 ServerPlayerEntity player = player(srv);
@@ -84,6 +88,7 @@ public class MultiverseClientGameTest implements FabricClientGameTest {
                 check(TravelMemory.stackOf(player).isEmpty(), "travel memory is empty at the end");
             });
 
+            checkMobAi(context, server);
             checkNaturalSpawns(context, server);
             showMobs(context, server);
             showBlocks(context, server);
@@ -291,6 +296,50 @@ public class MultiverseClientGameTest implements FabricClientGameTest {
                 || world.getBlockState(pos.down()).isOf(realm.portalBlock());
     }
 
+    // ------------------------------------------------------------------ mob AI
+
+    /** Spawns every mob with its AI on and checks that each one actually gets up and moves. */
+    private static void checkMobAi(ClientGameTestContext context, TestServerContext server) {
+        List<String> ids = Manifest.mobs();
+        Map<String, Vec3d> start = server.computeOnServer(srv -> {
+            ServerPlayerEntity player = player(srv);
+            ServerWorld world = srv.getOverworld();
+            BlockPos stage = PortalBuilder.safeSpot(world, 8000, 8000, -60);
+            player.teleport(world, stage.getX() + 0.5, stage.getY(), stage.getZ() + 0.5, Set.of(), 0.0F, 0.0F, false);
+            Map<String, Vec3d> out = new java.util.HashMap<>();
+            for (int i = 0; i < ids.size(); i++) {
+                Entity entity = ModEntities.type(ids.get(i)).create(world, SpawnReason.COMMAND);
+                double x = stage.getX() + 0.5 + (i % 5) * 6 - 12;
+                double z = stage.getZ() + 0.5 + 10 + (i / 5) * 6;
+                entity.refreshPositionAndAngles(x, stage.getY() + 1, z, 0.0F, 0.0F);
+                if (entity instanceof MobEntity mob) {
+                    mob.setPersistent();
+                }
+                entity.addCommandTag("ai_" + ids.get(i));
+                world.spawnEntity(entity);
+                out.put(ids.get(i), new Vec3d(x, stage.getY() + 1, z));
+            }
+            return out;
+        });
+        context.waitTicks(600);
+        server.runOnServer(srv -> {
+            ServerWorld world = srv.getOverworld();
+            for (String id : ids) {
+                Entity found = null;
+                for (Entity e : world.iterateEntities()) {
+                    if (e.getCommandTags().contains("ai_" + id)) {
+                        found = e;
+                    }
+                }
+                check(found != null && found.isAlive(), id + " is still alive after 600 ticks");
+                double moved = found.getEntityPos().distanceTo(start.get(id));
+                System.out.println("[multiverse-gametest] ai " + id + " moved " + String.format("%.1f", moved) + " blocks");
+                check(moved > 1.0, id + " moves around on its own (moved " + String.format("%.1f", moved) + ")");
+                found.discard();
+            }
+        });
+    }
+
     // ------------------------------------------------------------------ natural spawning
 
     /** Vanilla species that are native to a realm and may spawn there next to the Multiverse mobs. */
@@ -331,7 +380,7 @@ public class MultiverseClientGameTest implements FabricClientGameTest {
             List<String> mobs = found;
             System.out.println("[multiverse-gametest] spawned in " + realm.id() + ": " + new java.util.TreeMap<>(mobs.stream().collect(java.util.stream.Collectors.groupingBy(id -> id, java.util.stream.Collectors.counting()))));
             check(mobs.stream().anyMatch(id -> id.startsWith("multiverse:")), "a Multiverse mob spawned naturally in " + realm.id());
-            Set<String> allowed = NATIVE_VANILLA.get(realm.id());
+            Set<String> allowed = NATIVE_VANILLA.getOrDefault(realm.id(), Set.of());
             for (String id : new java.util.TreeSet<>(mobs)) {
                 boolean ours = id.startsWith("multiverse:");
                 boolean native_ = id.startsWith("minecraft:") && allowed.contains(id.substring("minecraft:".length()));

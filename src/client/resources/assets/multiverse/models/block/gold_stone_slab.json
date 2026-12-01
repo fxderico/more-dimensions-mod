@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "multiverse:block/gold_stone",
+    "side": "multiverse:block/gold_stone",
+    "top": "multiverse:block/gold_stone"
+  }
+}

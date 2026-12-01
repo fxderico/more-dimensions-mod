@@ -580,6 +580,118 @@
       "light": 0,
       "stairs_slab": false,
       "drop": null
+    },
+    {
+      "id": "coal_stone",
+      "kind": "stone",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "coal_stone_bricks",
+      "kind": "bricks",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "iron_stone",
+      "kind": "stone",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "iron_stone_bricks",
+      "kind": "bricks",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "copper_stone",
+      "kind": "stone",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "copper_stone_bricks",
+      "kind": "bricks",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "gold_stone",
+      "kind": "stone",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "gold_stone_bricks",
+      "kind": "bricks",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "redstone_stone",
+      "kind": "stone",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "redstone_stone_bricks",
+      "kind": "bricks",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "lapis_stone",
+      "kind": "stone",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "lapis_stone_bricks",
+      "kind": "bricks",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "diamond_stone",
+      "kind": "stone",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "diamond_stone_bricks",
+      "kind": "bricks",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "emerald_stone",
+      "kind": "stone",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "emerald_stone_bricks",
+      "kind": "bricks",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
     }
   ],
   "items": [
@@ -601,49 +713,113 @@
       "id": "aether",
       "name": "The Aether",
       "base": "multiverse:cloudstone",
-      "color": 8377599
+      "color": 8377599,
+      "default_frame": "minecraft:glowstone"
     },
     {
       "id": "honey",
       "name": "The Honey Hive",
       "base": "multiverse:honey_stone",
-      "color": 16758812
+      "color": 16758812,
+      "default_frame": "minecraft:honey_block"
     },
     {
       "id": "magma",
       "name": "The Magma Depths",
       "base": "multiverse:magma_stone",
-      "color": 16730642
+      "color": 16730642,
+      "default_frame": "minecraft:magma_block"
     },
     {
       "id": "mushroom",
       "name": "The Mycelium Wilds",
       "base": "multiverse:mycelium_stone",
-      "color": 11553791
+      "color": 11553791,
+      "default_frame": "minecraft:red_mushroom_block"
     },
     {
       "id": "warden",
       "name": "The Sculk Abyss",
       "base": "multiverse:sculkstone",
-      "color": 409674
+      "color": 409674,
+      "default_frame": "minecraft:sculk"
     },
     {
       "id": "frozen",
       "name": "The Frozen Reach",
       "base": "multiverse:froststone",
-      "color": 10479871
+      "color": 10479871,
+      "default_frame": "minecraft:packed_ice"
     },
     {
       "id": "crystal",
       "name": "The Prism Caverns",
       "base": "multiverse:prism_stone",
-      "color": 12745727
+      "color": 12745727,
+      "default_frame": "minecraft:amethyst_block"
     },
     {
       "id": "slime",
       "name": "The Gel Marsh",
       "base": "multiverse:jelly_stone",
-      "color": 6094666
+      "color": 6094666,
+      "default_frame": "minecraft:slime_block"
+    },
+    {
+      "id": "coal",
+      "name": "The Coal Seams",
+      "base": "multiverse:coal_stone",
+      "color": 2763306,
+      "default_frame": "minecraft:coal_block"
+    },
+    {
+      "id": "iron",
+      "name": "The Iron Ridge",
+      "base": "multiverse:iron_stone",
+      "color": 13215114,
+      "default_frame": "minecraft:iron_block"
+    },
+    {
+      "id": "copper",
+      "name": "The Copper Basin",
+      "base": "multiverse:copper_stone",
+      "color": 12871999,
+      "default_frame": "minecraft:copper_block"
+    },
+    {
+      "id": "gold",
+      "name": "The Golden Wastes",
+      "base": "multiverse:gold_stone",
+      "color": 16106776,
+      "default_frame": "minecraft:gold_block"
+    },
+    {
+      "id": "redstone",
+      "name": "The Redstone Circuit",
+      "base": "multiverse:redstone_stone",
+      "color": 12587024,
+      "default_frame": "minecraft:redstone_block"
+    },
+    {
+      "id": "lapis",
+      "name": "The Lapis Grotto",
+      "base": "multiverse:lapis_stone",
+      "color": 1851296,
+      "default_frame": "minecraft:lapis_block"
+    },
+    {
+      "id": "diamond",
+      "name": "The Diamond Vault",
+      "base": "multiverse:diamond_stone",
+      "color": 3135172,
+      "default_frame": "minecraft:diamond_block"
+    },
+    {
+      "id": "emerald",
+      "name": "The Emerald Highlands",
+      "base": "multiverse:emerald_stone",
+      "color": 1095760,
+      "default_frame": "minecraft:emerald_block"
     }
   ],
   "mobs": [

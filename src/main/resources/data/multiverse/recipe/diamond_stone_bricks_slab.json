@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": "multiverse:diamond_stone_bricks"
+  },
+  "result": {
+    "id": "multiverse:diamond_stone_bricks_slab",
+    "count": 6
+  }
+}

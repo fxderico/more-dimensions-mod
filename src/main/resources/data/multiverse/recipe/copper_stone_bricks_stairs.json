@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": "multiverse:copper_stone_bricks"
+  },
+  "result": {
+    "id": "multiverse:copper_stone_bricks_stairs",
+    "count": 4
+  }
+}

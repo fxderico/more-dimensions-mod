@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "multiverse:block/redstone_portal_ns"
+    },
+    "axis=z": {
+      "model": "multiverse:block/redstone_portal_ew"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": "multiverse:emerald_stone"
+  },
+  "result": {
+    "id": "multiverse:emerald_stone_stairs",
+    "count": 4
+  }
+}

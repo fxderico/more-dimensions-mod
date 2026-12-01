@@ -30,6 +30,22 @@
     "multiverse:polished_sculkstone_stairs",
     "multiverse:polished_froststone_stairs",
     "multiverse:polished_prism_stone_stairs",
-    "multiverse:polished_jelly_stone_stairs"
+    "multiverse:polished_jelly_stone_stairs",
+    "multiverse:coal_stone_stairs",
+    "multiverse:coal_stone_bricks_stairs",
+    "multiverse:iron_stone_stairs",
+    "multiverse:iron_stone_bricks_stairs",
+    "multiverse:copper_stone_stairs",
+    "multiverse:copper_stone_bricks_stairs",
+    "multiverse:gold_stone_stairs",
+    "multiverse:gold_stone_bricks_stairs",
+    "multiverse:redstone_stone_stairs",
+    "multiverse:redstone_stone_bricks_stairs",
+    "multiverse:lapis_stone_stairs",
+    "multiverse:lapis_stone_bricks_stairs",
+    "multiverse:diamond_stone_stairs",
+    "multiverse:diamond_stone_bricks_stairs",
+    "multiverse:emerald_stone_stairs",
+    "multiverse:emerald_stone_bricks_stairs"
   ]
 }

@@ -23,6 +23,14 @@
     "multiverse:glimmer_depths",
     "multiverse:gel_marsh",
     "multiverse:jelly_hills",
-    "multiverse:bouncy_bog"
+    "multiverse:bouncy_bog",
+    "multiverse:coal_lands",
+    "multiverse:iron_lands",
+    "multiverse:copper_lands",
+    "multiverse:gold_lands",
+    "multiverse:redstone_lands",
+    "multiverse:lapis_lands",
+    "multiverse:diamond_lands",
+    "multiverse:emerald_lands"
   ]
 }

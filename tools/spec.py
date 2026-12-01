@@ -30,6 +30,7 @@ REALMS = [
     dict(id="magma", name="The Magma Depths", frame=["magma_block"], portal=("#ff4a12", "#ffd36b"),
          base="multiverse:magma_stone"),
     dict(id="mushroom", name="The Mycelium Wilds", frame=["brown_mushroom_block", "red_mushroom_block", "mushroom_stem"],
+         default_frame="red_mushroom_block",
          portal=("#b04bff", "#ffb3f2"), base="multiverse:mycelium_stone"),
     dict(id="warden", name="The Sculk Abyss", frame=["sculk"], portal=("#06404a", "#2fe0e8"),
          base="multiverse:sculkstone"),
@@ -40,6 +41,40 @@ REALMS = [
     dict(id="slime", name="The Gel Marsh", frame=["slime_block"], portal=("#5cff4a", "#d6ffb0"),
          base="multiverse:jelly_stone"),
 ]
+
+# ----------------------------------------------------------------------------
+# Ore realms: a portal frame made of an ore block leads to a dimension that is one huge deposit of
+# that ore. id, name, frame blocks, vanilla ore, colour, portal colours, sky, fog, mobs
+# ----------------------------------------------------------------------------
+ORE_REALMS = [
+    ("coal", "The Coal Seams", ["coal_block"], "coal_ore", "#3a3a3a", ("#2a2a2a", "#8a8a8a"), "#a0a0a8", "#7a7a80",
+     {"monster": [("magma_hound", 40, 2, 3), ("crystal_beetle", 20, 1, 2)]}),
+    ("iron", "The Iron Ridge", ["iron_block"], "iron_ore", "#d8af93", ("#c9a58a", "#f0e0d0"), "#d8c8bc", "#c0a898",
+     {"monster": [("frost_yeti", 25, 1, 2), ("crystal_beetle", 30, 2, 3)]}),
+    ("copper", "The Copper Basin", ["copper_block", "exposed_copper", "weathered_copper", "oxidized_copper"], "copper_ore", "#c4693f",
+     ("#c4693f", "#4fd1a0"), "#e8b898", "#d09070",
+     {"monster": [("jelly_hopper", 35, 2, 3), ("crystal_beetle", 20, 1, 2)], "creature": [("sky_moa", 8, 1, 2)]}),
+    ("gold", "The Golden Wastes", ["gold_block"], "gold_ore", "#fcee4b", ("#f5c518", "#fff2a0"), "#fff0a0", "#f0d060",
+     {"monster": [("ember_wraith", 25, 1, 2), ("magma_hound", 25, 2, 3)]}),
+    ("redstone", "The Redstone Circuit", ["redstone_block"], "redstone_ore", "#e02020", ("#c01010", "#ff6060"), "#e89090", "#c04040",
+     {"monster": [("sculk_stalker", 40, 1, 2), ("ember_wraith", 20, 1, 2)]}),
+    ("lapis", "The Lapis Grotto", ["lapis_block"], "lapis_ore", "#2a56c6", ("#1c3fa0", "#6a9aff"), "#8aa8f0", "#5070c0",
+     {"monster": [("crystal_beetle", 30, 2, 3)], "ambient": [("prism_moth", 10, 3, 5)], "creature": [("sky_moa", 8, 1, 2)]}),
+    ("diamond", "The Diamond Vault", ["diamond_block"], "diamond_ore", "#4aedd9", ("#2fd6c4", "#d0fff8"), "#a0f0f0", "#70d8d0",
+     {"monster": [("frost_yeti", 25, 1, 2), ("crystal_beetle", 30, 2, 3)], "ambient": [("prism_moth", 10, 3, 5)],
+      "creature": [("frost_hare", 12, 2, 3)]}),
+    ("emerald", "The Emerald Highlands", ["emerald_block"], "emerald_ore", "#17dd62", ("#10b850", "#a0ffc0"), "#a0f0b8", "#60c080",
+     {"monster": [("jelly_hopper", 30, 2, 3), ("sporeling", 30, 2, 3)], "creature": [("glow_stag", 12, 2, 4)]}),
+]
+
+
+def _tint(gray, color, amount=0.16):
+    g, c = rgb(gray), rgb(color)
+    return tuple(int(g[i] + (c[i] - g[i]) * amount) for i in range(3))
+
+
+for _o in ORE_REALMS:
+    REALMS.append(dict(id=_o[0], name=_o[1], frame=_o[2], portal=_o[5], base=f"multiverse:{_o[0]}_stone", ore_realm=True))
 
 # ----------------------------------------------------------------------------
 # Blocks.  kind decides texture + model + class on the Java side.
@@ -193,6 +228,21 @@ def _extras():
 
 
 BLOCKS += _extras()
+
+
+def _ore_blocks():
+    out = []
+    for oid, name, _frame, _ore, color, _portal, _sky, _fog, _mobs in ORE_REALMS:
+        stone = [_tint(g, color) for g in ("#7d7d7d", "#8c8c8c", "#9d9d9d", "#666666")]
+        out.append(dict(id=f"{oid}_stone", kind="stone", name=f"{oid.capitalize()} Stone", pal=stone, vein=ramp(color, "#ffffff"),
+                        realm=oid, slab=True))
+        out.append(dict(id=f"{oid}_stone_bricks", kind="bricks", name=f"{oid.capitalize()} Stone Bricks",
+                        pal=[_tint(g, color, 0.2) for g in ("#767676", "#858585", "#959595", "#606060")],
+                        mortar=_tint("#3a3a3a", color, 0.25), realm=oid))
+    return out
+
+
+BLOCKS += _ore_blocks()
 
 # ----------------------------------------------------------------------------
 # Plain items.  shape picks the 16x16 silhouette in tools/textures.py

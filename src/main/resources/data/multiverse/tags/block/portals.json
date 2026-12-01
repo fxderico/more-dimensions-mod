@@ -8,6 +8,14 @@
     "multiverse:warden_portal",
     "multiverse:frozen_portal",
     "multiverse:crystal_portal",
-    "multiverse:slime_portal"
+    "multiverse:slime_portal",
+    "multiverse:coal_portal",
+    "multiverse:iron_portal",
+    "multiverse:copper_portal",
+    "multiverse:gold_portal",
+    "multiverse:redstone_portal",
+    "multiverse:lapis_portal",
+    "multiverse:diamond_portal",
+    "multiverse:emerald_portal"
   ]
 }

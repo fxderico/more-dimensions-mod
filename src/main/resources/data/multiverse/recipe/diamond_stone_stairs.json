@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": "multiverse:diamond_stone"
+  },
+  "result": {
+    "id": "multiverse:diamond_stone_stairs",
+    "count": 4
+  }
+}

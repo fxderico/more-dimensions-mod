@@ -1,6 +1,6 @@
 # Project: Multiverse
 
-A Fabric mod for Minecraft 1.21.11 that adds eight new dimensions, each with its own blocks, ores,
+A Fabric mod for Minecraft 1.21.11 that adds sixteen new dimensions, each with its own blocks, ores,
 terrain, weather colours and custom mobs, joined by a two way portal system. Everyone on a server
 needs the mod installed.
 
@@ -35,6 +35,22 @@ How travel works:
   block radius before a new one is generated, so portals are reused instead of duplicated.
 * All of it runs on the server thread with per entity data, so it is safe on multiplayer servers.
 * Falling out of the Aether sends you back to where you came from with slow falling.
+
+### Ore realms
+
+A frame of an ore block leads to a dimension that is one huge deposit of that ore, with its own stone
+and bricks, and pockets of the ore block itself so you can build the frame from inside.
+
+| Realm | Frame block |
+| --- | --- |
+| The Coal Seams | Block of Coal |
+| The Iron Ridge | Block of Iron |
+| The Copper Basin | Any copper block, any oxidation |
+| The Golden Wastes | Block of Gold |
+| The Redstone Circuit | Block of Redstone |
+| The Lapis Grotto | Block of Lapis Lazuli |
+| The Diamond Vault | Block of Diamond |
+| The Emerald Highlands | Block of Emerald |
 
 ## Blocks
 
