@@ -1,0 +1,30 @@
+name: release
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@v4
+      - run: ./gradlew build
+      - uses: softprops/action-gh-release@v2
+        with:
+          name: Project Multiverse ${{ github.ref_name }}
+          files: |
+            build/libs/project-multiverse-*.jar
+          generate_release_notes: true
+          body: |
+            Fabric mod for Minecraft 1.21.11. Needs Fabric Loader 0.18+ and Fabric API, installed on the server and on every client.
+
+            Eight dimensions, two way flint and steel portals, 14 custom mobs that spawn naturally, new blocks and ores per realm, beacon changes. See the README.

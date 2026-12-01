@@ -44,6 +44,8 @@ drop gems and shards that work as beacon payment.
 
 ## Mobs
 
+Only these spawn in the realms, plus the vanilla species that belong there (bees in Honey, striders and magma cubes in Magma, and so on). No zombies, skeletons, creepers or spiders.
+
 | Mob | Realm | Notes |
 | --- | --- | --- |
 | Sky Moa | Aether | Calm bird, glides, no fall damage |
@@ -58,6 +60,8 @@ drop gems and shards that work as beacon payment.
 | Nectar Wasp | Honey Hive | Flying, stings with poison once provoked |
 | Glow Stag | Mycelium Wilds | Shy deer with glowing antlers |
 | Ember Wraith | Magma Depths | Floating burning skull that spits fireballs |
+| Prism Moth | Prism Caverns | Harmless glittering flyer |
+| Frost Hare | Frozen Reach | Shy snow hare |
 
 ## Beacons
 
@@ -83,6 +87,7 @@ creates a world and plays through the mod:
   every one of them, then does Prism Caverns and Gel Marsh, checking after each hop that the player
   arrived inside the right portal, kept rotation and inventory, and that no duplicate portals exist
 * falls out of the Aether and checks the rescue
+* waits in every realm and checks that mobs spawn on their own and that only the realm's own cast appears
 * spawns every mob and places every block so the renderers and models are exercised, and saves
   screenshots
 

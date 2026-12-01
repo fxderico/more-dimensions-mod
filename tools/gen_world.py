@@ -525,7 +525,7 @@ def define_biomes():
           precip=False, carvers=[], spawn_prob=0.45)
 
     # ------------------------- Honey
-    honey_spawn = {"creature": [(mob("honey_golem"), 10, 1, 2), ("minecraft:bee", 12, 2, 4), (mob("nectar_wasp"), 8, 1, 3)]}
+    honey_spawn = {"creature": [(mob("honey_golem"), 10, 1, 2), ("minecraft:bee", 4, 2, 3), (mob("nectar_wasp"), 8, 1, 3)]}
     hm = "minecraft:music.overworld.flower_forest"
     biome("nectar_meadows", 0.7, 0.6, sky="#ffd37a", fog="#f7bf55", water="#f0b030", water_fog="#6b4a08", foliage="#e8c030",
           grass="#d8b830", music=hm,

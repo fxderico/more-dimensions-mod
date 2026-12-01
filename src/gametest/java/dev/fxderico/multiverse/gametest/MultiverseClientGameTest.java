@@ -297,7 +297,7 @@ public class MultiverseClientGameTest implements FabricClientGameTest {
     private static final Map<String, Set<String>> NATIVE_VANILLA = Map.of(
             "aether", Set.of(),
             "honey", Set.of("bee"),
-            "magma", Set.of("strider", "magma_cube", "blaze"),
+            "magma", Set.of("strider", "magma_cube", "blaze", "zombified_piglin"),  // piglins only ride striders
             "mushroom", Set.of("mooshroom"),
             "warden", Set.of("warden"),
             "frozen", Set.of("stray", "polar_bear", "rabbit"),
@@ -309,6 +309,8 @@ public class MultiverseClientGameTest implements FabricClientGameTest {
      * mobs has to show up, and nothing from outside the realm's own cast may.
      */
     private static void checkNaturalSpawns(ClientGameTestContext context, TestServerContext server) {
+        // The gametest world switches mob spawning off to stay deterministic, so turn it back on for this part.
+        server.runCommand("gamerule spawn_mobs true");
         server.runOnServer(srv -> srv.setDifficulty(Difficulty.NORMAL, true));
         for (Realm realm : Realm.all()) {
             server.runOnServer(srv -> {
@@ -319,7 +321,7 @@ public class MultiverseClientGameTest implements FabricClientGameTest {
             });
             context.waitTicks(100);
             List<String> found = List.of();
-            for (int attempt = 0; attempt < 8; attempt++) {
+            for (int attempt = 0; attempt < 25; attempt++) {
                 found = server.computeOnServer(srv -> mobsIn(srv.getWorld(realm.worldKey())));
                 if (found.stream().anyMatch(id -> id.startsWith("multiverse:"))) {
                     break;
@@ -327,11 +329,10 @@ public class MultiverseClientGameTest implements FabricClientGameTest {
                 context.waitTicks(60);
             }
             List<String> mobs = found;
-            System.out.println("[multiverse-gametest] spawned in " + realm.id() + ": " + mobs);
-            // Reported rather than enforced: natural spawns depend on chance and terrain, and the Aether did not produce one in time.
-            System.out.println("[multiverse-gametest] " + (mobs.stream().anyMatch(id -> id.startsWith("multiverse:")) ? "natural spawn seen in " : "NO natural spawn seen in ") + realm.id());
+            System.out.println("[multiverse-gametest] spawned in " + realm.id() + ": " + new java.util.TreeMap<>(mobs.stream().collect(java.util.stream.Collectors.groupingBy(id -> id, java.util.stream.Collectors.counting()))));
+            check(mobs.stream().anyMatch(id -> id.startsWith("multiverse:")), "a Multiverse mob spawned naturally in " + realm.id());
             Set<String> allowed = NATIVE_VANILLA.get(realm.id());
-            for (String id : mobs) {
+            for (String id : new java.util.TreeSet<>(mobs)) {
                 boolean ours = id.startsWith("multiverse:");
                 boolean native_ = id.startsWith("minecraft:") && allowed.contains(id.substring("minecraft:".length()));
                 check(ours || native_, id + " is allowed in " + realm.id());
@@ -342,6 +343,7 @@ public class MultiverseClientGameTest implements FabricClientGameTest {
             BlockPos safe = PortalBuilder.safeSpot(overworld, 0, 0, -60);
             player(srv).teleport(overworld, safe.getX() + 0.5, safe.getY(), safe.getZ() + 0.5, Set.of(), 0.0F, 0.0F, false);
         });
+        server.runCommand("gamerule spawn_mobs false");
         context.waitTicks(40);
     }
 
