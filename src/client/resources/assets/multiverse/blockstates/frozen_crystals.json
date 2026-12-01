@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=up": {
+      "model": "multiverse:block/frozen_crystals"
+    },
+    "facing=down": {
+      "model": "multiverse:block/frozen_crystals",
+      "x": 180
+    },
+    "facing=north": {
+      "model": "multiverse:block/frozen_crystals",
+      "x": 90
+    },
+    "facing=east": {
+      "model": "multiverse:block/frozen_crystals",
+      "x": 90,
+      "y": 90
+    },
+    "facing=south": {
+      "model": "multiverse:block/frozen_crystals",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west": {
+      "model": "multiverse:block/frozen_crystals",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

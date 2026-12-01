@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "multiverse:block/cloudstone_pillar_top",
+    "side": "multiverse:block/cloudstone_pillar"
+  }
+}

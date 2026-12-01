@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABA",
+    "CCC"
+  ],
+  "key": {
+    "A": "minecraft:honey_bottle",
+    "B": "multiverse:amber",
+    "C": "minecraft:wheat"
+  },
+  "result": {
+    "id": "multiverse:honey_tart",
+    "count": 2
+  }
+}

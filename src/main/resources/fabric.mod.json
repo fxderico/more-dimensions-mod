@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "multiverse",
+  "version": "${version}",
+  "name": "Project: Multiverse",
+  "description": "Eight new dimensions with their own blocks, ores, mobs and a two way portal system. Light a frame with flint and steel.",
+  "authors": ["fxderico"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.fxderico.multiverse.Multiverse"],
+    "client": ["dev.fxderico.multiverse.client.MultiverseClient"]
+  },
+  "mixins": ["multiverse.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

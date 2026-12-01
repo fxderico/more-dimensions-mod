@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "multiverse:zenith_gem"
+  },
+  "result": {
+    "id": "multiverse:zenith_block",
+    "count": 1
+  }
+}

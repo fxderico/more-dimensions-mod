@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "multiverse:cinder_shard"
+  },
+  "result": {
+    "id": "multiverse:cinder_block",
+    "count": 1
+  }
+}

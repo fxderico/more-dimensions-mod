@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "multiverse:block/hive_log"
+    },
+    "axis=z": {
+      "model": "multiverse:block/hive_log_horizontal",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "multiverse:block/hive_log_horizontal",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

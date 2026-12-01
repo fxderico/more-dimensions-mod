@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "multiverse:block/polished_sculkstone",
+    "side": "multiverse:block/polished_sculkstone",
+    "top": "multiverse:block/polished_sculkstone"
+  }
+}

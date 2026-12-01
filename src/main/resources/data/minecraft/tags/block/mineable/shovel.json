@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "multiverse:sky_dirt",
+    "multiverse:sky_grass_block",
+    "multiverse:nectar_grass_block",
+    "multiverse:hive_soil",
+    "multiverse:cinder_soil",
+    "multiverse:spore_soil",
+    "multiverse:abyssal_soil",
+    "multiverse:frozen_soil",
+    "multiverse:gel_soil"
+  ]
+}

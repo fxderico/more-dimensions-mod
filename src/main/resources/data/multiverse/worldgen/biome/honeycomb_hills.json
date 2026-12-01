@@ -1,0 +1,93 @@
+{
+  "attributes": {
+    "minecraft:visual/sky_color": "#ffdc8a",
+    "minecraft:visual/fog_color": "#f8c860",
+    "minecraft:visual/water_fog_color": "#6b4a08",
+    "minecraft:audio/background_music": {
+      "default": {
+        "min_delay": 12000,
+        "max_delay": 24000,
+        "sound": "minecraft:music.overworld.flower_forest"
+      }
+    }
+  },
+  "carvers": [
+    "minecraft:cave",
+    "minecraft:cave_extra_underground",
+    "minecraft:canyon"
+  ],
+  "downfall": 0.3,
+  "effects": {
+    "water_color": "#f0b030",
+    "foliage_color": "#e0b828",
+    "grass_color": "#d0a828"
+  },
+  "features": [
+    [],
+    [
+      "multiverse:honey_pool"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [
+      "multiverse:ore_amber",
+      "multiverse:ore_honeycomb",
+      "multiverse:ore_amber_block",
+      "multiverse:ore_hive_soil"
+    ],
+    [],
+    [],
+    [
+      "multiverse:honey_grass"
+    ],
+    []
+  ],
+  "has_precipitation": true,
+  "spawn_costs": {},
+  "spawners": {
+    "monster": [
+      {
+        "type": "minecraft:spider",
+        "weight": 20,
+        "minCount": 2,
+        "maxCount": 3
+      }
+    ],
+    "creature": [
+      {
+        "type": "multiverse:honey_golem",
+        "weight": 10,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "minecraft:bee",
+        "weight": 12,
+        "minCount": 2,
+        "maxCount": 4
+      },
+      {
+        "type": "multiverse:nectar_wasp",
+        "weight": 8,
+        "minCount": 1,
+        "maxCount": 3
+      }
+    ],
+    "ambient": [
+      {
+        "type": "minecraft:bat",
+        "weight": 6,
+        "minCount": 4,
+        "maxCount": 6
+      }
+    ],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "temperature": 0.9
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": "multiverse:jelly_bricks"
+  },
+  "result": {
+    "id": "multiverse:jelly_bricks_stairs",
+    "count": 4
+  }
+}

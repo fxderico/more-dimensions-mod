@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": "multiverse:polished_froststone"
+  },
+  "result": {
+    "id": "multiverse:polished_froststone_slab",
+    "count": 6
+  }
+}

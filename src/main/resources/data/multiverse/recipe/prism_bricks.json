@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": "multiverse:prism_stone"
+  },
+  "result": {
+    "id": "multiverse:prism_bricks",
+    "count": 4
+  }
+}

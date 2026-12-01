@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "multiverse:block/spore_soil_top",
+    "side": "multiverse:block/spore_soil_side",
+    "bottom": "multiverse:block/mycelium_stone"
+  }
+}

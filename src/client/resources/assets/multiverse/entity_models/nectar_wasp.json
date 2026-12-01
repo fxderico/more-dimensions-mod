@@ -1,0 +1,374 @@
+{
+ "texture": [
+  64,
+  32
+ ],
+ "parts": [
+  {
+   "name": "body",
+   "parent": null,
+   "pivot": [
+    0,
+    14,
+    0
+   ],
+   "box": [
+    -3,
+    -3,
+    -5,
+    6,
+    6,
+    10
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "anim": [
+    {
+     "type": "bob",
+     "amp": 0.8,
+     "speed": 0.12
+    }
+   ],
+   "mirror": false
+  },
+  {
+   "name": "head",
+   "parent": "body",
+   "pivot": [
+    0,
+    14,
+    -5
+   ],
+   "box": [
+    -2.5,
+    -2.5,
+    -4,
+    5,
+    5,
+    4
+   ],
+   "uv": [
+    32,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "anim": [
+    {
+     "type": "look"
+    }
+   ],
+   "mirror": false
+  },
+  {
+   "name": "stinger",
+   "parent": "body",
+   "pivot": [
+    0,
+    14,
+    5
+   ],
+   "box": [
+    -0.5,
+    -0.5,
+    0,
+    1,
+    1,
+    4
+   ],
+   "uv": [
+    50,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "anim": [],
+   "mirror": false
+  },
+  {
+   "name": "ant_r",
+   "parent": "head",
+   "pivot": [
+    -1,
+    11.5,
+    -8
+   ],
+   "box": [
+    -0.5,
+    -4,
+    -0.5,
+    1,
+    4,
+    1
+   ],
+   "uv": [
+    60,
+    0
+   ],
+   "rot": [
+    -25,
+    0,
+    0
+   ],
+   "anim": [],
+   "mirror": false
+  },
+  {
+   "name": "ant_l",
+   "parent": "head",
+   "pivot": [
+    1,
+    11.5,
+    -8
+   ],
+   "box": [
+    -0.5,
+    -4,
+    -0.5,
+    1,
+    4,
+    1
+   ],
+   "uv": [
+    0,
+    16
+   ],
+   "rot": [
+    -25,
+    0,
+    0
+   ],
+   "anim": [],
+   "mirror": false
+  },
+  {
+   "name": "wing_r",
+   "parent": "body",
+   "pivot": [
+    -2,
+    11,
+    -1
+   ],
+   "box": [
+    -9,
+    0,
+    -2,
+    9,
+    1,
+    5
+   ],
+   "uv": [
+    4,
+    16
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "anim": [
+    {
+     "type": "flap",
+     "amp": 0.9,
+     "speed": 1.6,
+     "sign": -1.0,
+     "base": -0.2
+    }
+   ],
+   "mirror": false
+  },
+  {
+   "name": "wing_l",
+   "parent": "body",
+   "pivot": [
+    2,
+    11,
+    -1
+   ],
+   "box": [
+    0,
+    0,
+    -2,
+    9,
+    1,
+    5
+   ],
+   "uv": [
+    32,
+    16
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "anim": [
+    {
+     "type": "flap",
+     "amp": 0.9,
+     "speed": 1.6,
+     "sign": 1.0,
+     "base": 0.2
+    }
+   ],
+   "mirror": false
+  },
+  {
+   "name": "leg_a",
+   "parent": "body",
+   "pivot": [
+    -1.5,
+    17.5,
+    -2
+   ],
+   "box": [
+    -0.5,
+    0,
+    -0.5,
+    1,
+    4,
+    1
+   ],
+   "uv": [
+    60,
+    16
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "anim": [
+    {
+     "type": "sway",
+     "amp": 0.15,
+     "speed": 0.1,
+     "phase": -3.5,
+     "axis": "x"
+    }
+   ],
+   "mirror": false
+  },
+  {
+   "name": "leg_b",
+   "parent": "body",
+   "pivot": [
+    1.5,
+    17.5,
+    -2
+   ],
+   "box": [
+    -0.5,
+    0,
+    -0.5,
+    1,
+    4,
+    1
+   ],
+   "uv": [
+    0,
+    22
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "anim": [
+    {
+     "type": "sway",
+     "amp": 0.15,
+     "speed": 0.1,
+     "phase": -0.5,
+     "axis": "x"
+    }
+   ],
+   "mirror": false
+  },
+  {
+   "name": "leg_c",
+   "parent": "body",
+   "pivot": [
+    -1.5,
+    17.5,
+    1
+   ],
+   "box": [
+    -0.5,
+    0,
+    -0.5,
+    1,
+    4,
+    1
+   ],
+   "uv": [
+    4,
+    22
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "anim": [
+    {
+     "type": "sway",
+     "amp": 0.15,
+     "speed": 0.1,
+     "phase": -0.5,
+     "axis": "x"
+    }
+   ],
+   "mirror": false
+  },
+  {
+   "name": "leg_d",
+   "parent": "body",
+   "pivot": [
+    1.5,
+    17.5,
+    1
+   ],
+   "box": [
+    -0.5,
+    0,
+    -0.5,
+    1,
+    4,
+    1
+   ],
+   "uv": [
+    8,
+    22
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "anim": [
+    {
+     "type": "sway",
+     "amp": 0.15,
+     "speed": 0.1,
+     "phase": 2.5,
+     "axis": "x"
+    }
+   ],
+   "mirror": false
+  }
+ ]
+}

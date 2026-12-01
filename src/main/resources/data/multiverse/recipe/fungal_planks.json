@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "multiverse:fungal_log"
+  ],
+  "result": {
+    "id": "multiverse:fungal_planks",
+    "count": 4
+  }
+}

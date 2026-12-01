@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "multiverse:azure_planks_stairs",
+    "multiverse:hive_planks_stairs",
+    "multiverse:fungal_planks_stairs",
+    "multiverse:froststone_stairs",
+    "multiverse:frost_planks_stairs",
+    "multiverse:polished_froststone_stairs"
+  ]
+}

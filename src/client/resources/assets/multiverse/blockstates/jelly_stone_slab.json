@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "multiverse:block/jelly_stone_slab"
+    },
+    "type=top": {
+      "model": "multiverse:block/jelly_stone_slab_top"
+    },
+    "type=double": {
+      "model": "multiverse:block/jelly_stone"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": "multiverse:volcanic_rock"
+  },
+  "result": {
+    "id": "multiverse:volcanic_rock_slab",
+    "count": 6
+  }
+}

@@ -1,0 +1,663 @@
+{
+  "blocks": [
+    {
+      "id": "sky_dirt",
+      "kind": "soil",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "sky_grass_block",
+      "kind": "grass",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "cloudstone",
+      "kind": "stone",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "cloudstone_bricks",
+      "kind": "bricks",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "azure_log",
+      "kind": "log",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "azure_planks",
+      "kind": "planks",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "azure_leaves",
+      "kind": "leaves",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "golden_leaves",
+      "kind": "leaves",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "zenith_ore",
+      "kind": "ore",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": "zenith_gem"
+    },
+    {
+      "id": "zenith_block",
+      "kind": "gem",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "honey_stone",
+      "kind": "stone",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "honey_stone_bricks",
+      "kind": "bricks",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "honeycomb_bricks",
+      "kind": "comb",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "amber_ore",
+      "kind": "ore",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": "amber"
+    },
+    {
+      "id": "amber_block",
+      "kind": "gem",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "nectar_grass_block",
+      "kind": "grass",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "hive_soil",
+      "kind": "soil",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "hive_log",
+      "kind": "log",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "hive_planks",
+      "kind": "planks",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "nectar_leaves",
+      "kind": "leaves",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "magma_stone",
+      "kind": "stone",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "volcanic_rock",
+      "kind": "stone",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "volcanic_bricks",
+      "kind": "bricks",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "cinder_ore",
+      "kind": "ore",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": "cinder_shard"
+    },
+    {
+      "id": "cinder_soil",
+      "kind": "soil",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "cinder_block",
+      "kind": "gem",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "mycelium_stone",
+      "kind": "stone",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "mycelium_stone_bricks",
+      "kind": "bricks",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "spore_soil",
+      "kind": "grass",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "fungal_log",
+      "kind": "log",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "fungal_planks",
+      "kind": "planks",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "glowcap_block",
+      "kind": "glow",
+      "light": 13,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "spore_crystals",
+      "kind": "cluster",
+      "light": 6,
+      "stairs_slab": false,
+      "drop": "spore_shard"
+    },
+    {
+      "id": "spore_ore",
+      "kind": "ore",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": "spore_shard"
+    },
+    {
+      "id": "sculkstone",
+      "kind": "stone",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "ancient_sculk_bricks",
+      "kind": "bricks",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "echo_crystals",
+      "kind": "cluster",
+      "light": 7,
+      "stairs_slab": false,
+      "drop": "echo_fragment"
+    },
+    {
+      "id": "echo_ore",
+      "kind": "ore",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": "echo_fragment"
+    },
+    {
+      "id": "abyssal_soil",
+      "kind": "soil",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "froststone",
+      "kind": "stone",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "glacier_bricks",
+      "kind": "bricks",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "frozen_crystals",
+      "kind": "cluster",
+      "light": 4,
+      "stairs_slab": false,
+      "drop": "frost_shard"
+    },
+    {
+      "id": "frost_ore",
+      "kind": "ore",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": "frost_shard"
+    },
+    {
+      "id": "frozen_soil",
+      "kind": "grass",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "frost_log",
+      "kind": "log",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "frost_planks",
+      "kind": "planks",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "frost_leaves",
+      "kind": "leaves",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "prism_stone",
+      "kind": "stone",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "prism_bricks",
+      "kind": "bricks",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "prism_crystals",
+      "kind": "cluster",
+      "light": 8,
+      "stairs_slab": false,
+      "drop": "prism_shard"
+    },
+    {
+      "id": "prism_ore",
+      "kind": "ore",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": "prism_shard"
+    },
+    {
+      "id": "jelly_stone",
+      "kind": "stone",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "jelly_bricks",
+      "kind": "bricks",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "gel_soil",
+      "kind": "grass",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "gloop_ore",
+      "kind": "ore",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": "gloop_ball"
+    },
+    {
+      "id": "polished_cloudstone",
+      "kind": "polished",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "cloudstone_pillar",
+      "kind": "pillar",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "sunstone",
+      "kind": "lamp",
+      "light": 15,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "polished_honey_stone",
+      "kind": "polished",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "honey_stone_pillar",
+      "kind": "pillar",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "honey_lamp",
+      "kind": "lamp",
+      "light": 15,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "polished_magma_stone",
+      "kind": "polished",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "magma_stone_pillar",
+      "kind": "pillar",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "magma_lamp",
+      "kind": "lamp",
+      "light": 14,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "polished_mycelium_stone",
+      "kind": "polished",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "mycelium_stone_pillar",
+      "kind": "pillar",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "spore_lantern",
+      "kind": "lamp",
+      "light": 13,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "polished_sculkstone",
+      "kind": "polished",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "sculkstone_pillar",
+      "kind": "pillar",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "echo_lamp",
+      "kind": "lamp",
+      "light": 12,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "polished_froststone",
+      "kind": "polished",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "froststone_pillar",
+      "kind": "pillar",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "frost_lamp",
+      "kind": "lamp",
+      "light": 14,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "polished_prism_stone",
+      "kind": "polished",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "prism_stone_pillar",
+      "kind": "pillar",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "prism_lamp",
+      "kind": "lamp",
+      "light": 15,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "polished_jelly_stone",
+      "kind": "polished",
+      "light": 0,
+      "stairs_slab": true,
+      "drop": null
+    },
+    {
+      "id": "jelly_stone_pillar",
+      "kind": "pillar",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "jelly_lamp",
+      "kind": "lamp",
+      "light": 14,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "prism_glass",
+      "kind": "glass",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "frost_glass",
+      "kind": "glass",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "jelly_glass",
+      "kind": "glass",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": null
+    },
+    {
+      "id": "amber_glass",
+      "kind": "glass",
+      "light": 0,
+      "stairs_slab": false,
+      "drop": null
+    }
+  ],
+  "items": [
+    "zenith_gem",
+    "amber",
+    "cinder_shard",
+    "spore_shard",
+    "echo_fragment",
+    "frost_shard",
+    "prism_shard",
+    "gloop_ball",
+    "moa_feather",
+    "honey_tart",
+    "yeti_fur",
+    "hound_fang"
+  ],
+  "realms": [
+    {
+      "id": "aether",
+      "name": "The Aether",
+      "base": "multiverse:cloudstone",
+      "color": 8377599
+    },
+    {
+      "id": "honey",
+      "name": "The Honey Hive",
+      "base": "multiverse:honey_stone",
+      "color": 16758812
+    },
+    {
+      "id": "magma",
+      "name": "The Magma Depths",
+      "base": "multiverse:magma_stone",
+      "color": 16730642
+    },
+    {
+      "id": "mushroom",
+      "name": "The Mycelium Wilds",
+      "base": "multiverse:mycelium_stone",
+      "color": 11553791
+    },
+    {
+      "id": "warden",
+      "name": "The Sculk Abyss",
+      "base": "multiverse:sculkstone",
+      "color": 409674
+    },
+    {
+      "id": "frozen",
+      "name": "The Frozen Reach",
+      "base": "multiverse:froststone",
+      "color": 10479871
+    },
+    {
+      "id": "crystal",
+      "name": "The Prism Caverns",
+      "base": "multiverse:prism_stone",
+      "color": 12745727
+    },
+    {
+      "id": "slime",
+      "name": "The Gel Marsh",
+      "base": "multiverse:jelly_stone",
+      "color": 6094666
+    }
+  ],
+  "mobs": [
+    "sky_moa",
+    "zephyr",
+    "honey_golem",
+    "magma_hound",
+    "sporeling",
+    "sculk_stalker",
+    "frost_yeti",
+    "crystal_beetle",
+    "jelly_hopper",
+    "nectar_wasp",
+    "glow_stag",
+    "ember_wraith"
+  ]
+}

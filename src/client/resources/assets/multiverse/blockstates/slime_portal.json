@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "multiverse:block/slime_portal_ns"
+    },
+    "axis=z": {
+      "model": "multiverse:block/slime_portal_ew"
+    }
+  }
+}

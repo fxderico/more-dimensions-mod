@@ -1,0 +1,31 @@
+{
+  "replace": false,
+  "values": [
+    "multiverse:sky_dirt",
+    "multiverse:sky_grass_block",
+    "multiverse:cloudstone",
+    "multiverse:zenith_ore",
+    "multiverse:honey_stone",
+    "multiverse:amber_ore",
+    "multiverse:nectar_grass_block",
+    "multiverse:hive_soil",
+    "multiverse:magma_stone",
+    "multiverse:volcanic_rock",
+    "multiverse:cinder_ore",
+    "multiverse:cinder_soil",
+    "multiverse:mycelium_stone",
+    "multiverse:spore_soil",
+    "multiverse:spore_ore",
+    "multiverse:sculkstone",
+    "multiverse:echo_ore",
+    "multiverse:abyssal_soil",
+    "multiverse:froststone",
+    "multiverse:frost_ore",
+    "multiverse:frozen_soil",
+    "multiverse:prism_stone",
+    "multiverse:prism_ore",
+    "multiverse:jelly_stone",
+    "multiverse:gel_soil",
+    "multiverse:gloop_ore"
+  ]
+}

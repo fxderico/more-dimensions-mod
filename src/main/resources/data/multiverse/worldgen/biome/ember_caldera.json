@@ -1,0 +1,97 @@
+{
+  "attributes": {
+    "minecraft:visual/fog_color": "#4a1204",
+    "minecraft:visual/ambient_particles": [
+      {
+        "particle": {
+          "type": "minecraft:ash"
+        },
+        "probability": 0.01
+      }
+    ],
+    "minecraft:audio/background_music": {
+      "default": {
+        "min_delay": 12000,
+        "max_delay": 24000,
+        "sound": "minecraft:music.nether.basalt_deltas"
+      }
+    }
+  },
+  "carvers": "minecraft:nether_cave",
+  "downfall": 0.0,
+  "effects": {
+    "water_color": "#3f76e4"
+  },
+  "features": [
+    [],
+    [
+      "multiverse:lava_pool_underground"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [
+      "multiverse:ore_cinder",
+      "multiverse:ore_cinder_magma",
+      "multiverse:ore_cinder_block"
+    ],
+    [
+      "multiverse:volcanic_blobs",
+      "multiverse:magma_pockets",
+      "multiverse:cinder_soil_blobs"
+    ],
+    [
+      "multiverse:magma_spring"
+    ],
+    [
+      "multiverse:ember_fire"
+    ],
+    []
+  ],
+  "has_precipitation": false,
+  "spawn_costs": {},
+  "spawners": {
+    "monster": [
+      {
+        "type": "multiverse:magma_hound",
+        "weight": 60,
+        "minCount": 2,
+        "maxCount": 4
+      },
+      {
+        "type": "minecraft:magma_cube",
+        "weight": 24,
+        "minCount": 2,
+        "maxCount": 4
+      },
+      {
+        "type": "minecraft:blaze",
+        "weight": 8,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "multiverse:ember_wraith",
+        "weight": 14,
+        "minCount": 1,
+        "maxCount": 2
+      }
+    ],
+    "creature": [
+      {
+        "type": "minecraft:strider",
+        "weight": 40,
+        "minCount": 1,
+        "maxCount": 2
+      }
+    ],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "temperature": 2.0
+}

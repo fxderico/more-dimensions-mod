@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "F",
+    "S",
+    "#"
+  ],
+  "key": {
+    "F": "multiverse:moa_feather",
+    "S": "minecraft:stick",
+    "#": "minecraft:flint"
+  },
+  "result": {
+    "id": "minecraft:arrow",
+    "count": 8
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "multiverse:block/ancient_sculk_bricks",
+    "side": "multiverse:block/ancient_sculk_bricks",
+    "top": "multiverse:block/ancient_sculk_bricks"
+  }
+}

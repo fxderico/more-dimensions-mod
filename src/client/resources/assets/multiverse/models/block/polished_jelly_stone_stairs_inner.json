@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "multiverse:block/polished_jelly_stone",
+    "side": "multiverse:block/polished_jelly_stone",
+    "top": "multiverse:block/polished_jelly_stone"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "multiverse:block/jelly_stone_pillar"
+    },
+    "axis=z": {
+      "model": "multiverse:block/jelly_stone_pillar_horizontal",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "multiverse:block/jelly_stone_pillar_horizontal",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

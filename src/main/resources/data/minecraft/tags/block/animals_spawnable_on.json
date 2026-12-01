@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "multiverse:sky_grass_block",
+    "multiverse:nectar_grass_block",
+    "multiverse:spore_soil",
+    "multiverse:frozen_soil",
+    "multiverse:gel_soil",
+    "multiverse:cinder_soil",
+    "multiverse:cloudstone",
+    "multiverse:honey_stone",
+    "multiverse:mycelium_stone",
+    "multiverse:froststone"
+  ]
+}

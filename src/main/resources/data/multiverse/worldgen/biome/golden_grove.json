@@ -1,0 +1,77 @@
+{
+  "attributes": {
+    "minecraft:visual/sky_color": "#a8dcff",
+    "minecraft:visual/fog_color": "#fff3d0",
+    "minecraft:visual/ambient_particles": [
+      {
+        "particle": {
+          "type": "minecraft:end_rod"
+        },
+        "probability": 0.0012
+      }
+    ],
+    "minecraft:audio/background_music": {
+      "default": {
+        "min_delay": 12000,
+        "max_delay": 24000,
+        "sound": "minecraft:music.overworld.meadow"
+      }
+    }
+  },
+  "carvers": [],
+  "downfall": 0.4,
+  "effects": {
+    "water_color": "#5fc8ff",
+    "foliage_color": "#ffd54a",
+    "grass_color": "#7ff0a8"
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "multiverse:ore_zenith",
+      "multiverse:ore_sky_dirt",
+      "multiverse:ore_sunstone"
+    ],
+    [],
+    [],
+    [
+      "multiverse:azure_tree",
+      "multiverse:sky_flowers",
+      "multiverse:sky_grass",
+      "multiverse:golden_tree"
+    ],
+    []
+  ],
+  "has_precipitation": false,
+  "spawn_costs": {},
+  "spawners": {
+    "monster": [
+      {
+        "type": "multiverse:zephyr",
+        "weight": 16,
+        "minCount": 1,
+        "maxCount": 2
+      }
+    ],
+    "creature": [
+      {
+        "type": "multiverse:sky_moa",
+        "weight": 14,
+        "minCount": 2,
+        "maxCount": 4
+      }
+    ],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "temperature": 0.9
+}

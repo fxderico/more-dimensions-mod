@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "multiverse:frost_log"
+  ],
+  "result": {
+    "id": "multiverse:frost_planks",
+    "count": 4
+  }
+}

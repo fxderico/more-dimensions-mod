@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "multiverse:azure_leaves",
+    "multiverse:golden_leaves",
+    "multiverse:nectar_leaves",
+    "multiverse:frost_leaves"
+  ]
+}

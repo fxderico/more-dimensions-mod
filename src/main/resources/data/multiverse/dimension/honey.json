@@ -1,0 +1,102 @@
+{
+  "type": "multiverse:honey",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "multiverse:honey",
+    "biome_source": {
+      "type": "minecraft:multi_noise",
+      "biomes": [
+        {
+          "biome": "multiverse:nectar_meadows",
+          "parameters": {
+            "temperature": [
+              -1,
+              -0.2
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "continentalness": [
+              -1.2,
+              1.2
+            ],
+            "erosion": [
+              -1.2,
+              1.2
+            ],
+            "depth": [
+              -1.2,
+              1.2
+            ],
+            "weirdness": [
+              -1.2,
+              1.2
+            ],
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "multiverse:hive_forest",
+          "parameters": {
+            "temperature": [
+              -0.2,
+              0.35
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "continentalness": [
+              -1.2,
+              1.2
+            ],
+            "erosion": [
+              -1.2,
+              1.2
+            ],
+            "depth": [
+              -1.2,
+              1.2
+            ],
+            "weirdness": [
+              -1.2,
+              1.2
+            ],
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "multiverse:honeycomb_hills",
+          "parameters": {
+            "temperature": [
+              0.35,
+              1
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "continentalness": [
+              -1.2,
+              1.2
+            ],
+            "erosion": [
+              -1.2,
+              1.2
+            ],
+            "depth": [
+              -1.2,
+              1.2
+            ],
+            "weirdness": [
+              -1.2,
+              1.2
+            ],
+            "offset": 0.0
+          }
+        }
+      ]
+    }
+  }
+}

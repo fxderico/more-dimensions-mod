@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": "multiverse:volcanic_bricks"
+  },
+  "result": {
+    "id": "multiverse:volcanic_bricks_stairs",
+    "count": 4
+  }
+}

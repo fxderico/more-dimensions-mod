@@ -1,0 +1,94 @@
+{
+  "attributes": {
+    "minecraft:visual/sky_color": "#98f87a",
+    "minecraft:visual/fog_color": "#6ed44c",
+    "minecraft:visual/water_fog_color": "#0a4a10",
+    "minecraft:audio/background_music": {
+      "default": {
+        "min_delay": 12000,
+        "max_delay": 24000,
+        "sound": "minecraft:music.overworld.swamp"
+      }
+    }
+  },
+  "carvers": [
+    "minecraft:cave",
+    "minecraft:cave_extra_underground",
+    "minecraft:canyon"
+  ],
+  "downfall": 0.9,
+  "effects": {
+    "water_color": "#58ff62",
+    "foliage_color": "#6ce040",
+    "grass_color": "#6cf040"
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "multiverse:ore_gloop",
+      "multiverse:ore_slime_block",
+      "multiverse:ore_gel_soil"
+    ],
+    [
+      "multiverse:gel_disk"
+    ],
+    [],
+    [
+      "multiverse:marsh_grass",
+      "multiverse:marsh_flowers"
+    ],
+    []
+  ],
+  "has_precipitation": true,
+  "spawn_costs": {},
+  "spawners": {
+    "monster": [
+      {
+        "type": "multiverse:jelly_hopper",
+        "weight": 50,
+        "minCount": 2,
+        "maxCount": 4
+      },
+      {
+        "type": "minecraft:slime",
+        "weight": 20,
+        "minCount": 2,
+        "maxCount": 4
+      }
+    ],
+    "creature": [
+      {
+        "type": "minecraft:frog",
+        "weight": 14,
+        "minCount": 2,
+        "maxCount": 4
+      }
+    ],
+    "ambient": [
+      {
+        "type": "minecraft:bat",
+        "weight": 4,
+        "minCount": 2,
+        "maxCount": 4
+      }
+    ],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [
+      {
+        "type": "minecraft:squid",
+        "weight": 6,
+        "minCount": 1,
+        "maxCount": 3
+      }
+    ],
+    "water_ambient": [],
+    "misc": []
+  },
+  "temperature": 0.7
+}

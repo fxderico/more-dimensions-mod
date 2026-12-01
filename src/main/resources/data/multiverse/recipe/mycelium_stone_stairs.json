@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": "multiverse:mycelium_stone"
+  },
+  "result": {
+    "id": "multiverse:mycelium_stone_stairs",
+    "count": 4
+  }
+}

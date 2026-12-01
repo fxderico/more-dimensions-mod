@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": "multiverse:magma_stone"
+  },
+  "result": {
+    "id": "multiverse:magma_stone_slab",
+    "count": 6
+  }
+}

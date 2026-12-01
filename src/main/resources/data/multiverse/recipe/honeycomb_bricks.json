@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": "minecraft:honeycomb"
+  },
+  "result": {
+    "id": "multiverse:honeycomb_bricks",
+    "count": 4
+  }
+}

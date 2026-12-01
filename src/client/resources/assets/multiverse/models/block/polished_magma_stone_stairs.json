@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "multiverse:block/polished_magma_stone",
+    "side": "multiverse:block/polished_magma_stone",
+    "top": "multiverse:block/polished_magma_stone"
+  }
+}

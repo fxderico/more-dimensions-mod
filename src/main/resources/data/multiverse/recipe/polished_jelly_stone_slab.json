@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": "multiverse:polished_jelly_stone"
+  },
+  "result": {
+    "id": "multiverse:polished_jelly_stone_slab",
+    "count": 6
+  }
+}

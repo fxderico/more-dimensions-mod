@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "multiverse:block/glacier_bricks",
+    "side": "multiverse:block/glacier_bricks",
+    "top": "multiverse:block/glacier_bricks"
+  }
+}

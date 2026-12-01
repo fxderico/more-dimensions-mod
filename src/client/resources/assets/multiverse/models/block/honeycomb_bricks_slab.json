@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "multiverse:block/honeycomb_bricks",
+    "side": "multiverse:block/honeycomb_bricks",
+    "top": "multiverse:block/honeycomb_bricks"
+  }
+}

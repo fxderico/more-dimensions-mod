@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "multiverse:block/fungal_planks",
+    "side": "multiverse:block/fungal_planks",
+    "top": "multiverse:block/fungal_planks"
+  }
+}

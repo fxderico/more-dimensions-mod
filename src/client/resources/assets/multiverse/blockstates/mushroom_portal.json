@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "multiverse:block/mushroom_portal_ns"
+    },
+    "axis=z": {
+      "model": "multiverse:block/mushroom_portal_ew"
+    }
+  }
+}

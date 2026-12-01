@@ -1,0 +1,102 @@
+{
+  "type": "multiverse:crystal",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "multiverse:crystal",
+    "biome_source": {
+      "type": "minecraft:multi_noise",
+      "biomes": [
+        {
+          "biome": "multiverse:prism_caverns",
+          "parameters": {
+            "temperature": [
+              -1,
+              -0.2
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "continentalness": [
+              -1.2,
+              1.2
+            ],
+            "erosion": [
+              -1.2,
+              1.2
+            ],
+            "depth": [
+              -1.2,
+              1.2
+            ],
+            "weirdness": [
+              -1.2,
+              1.2
+            ],
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "multiverse:amethyst_garden",
+          "parameters": {
+            "temperature": [
+              -0.2,
+              0.4
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "continentalness": [
+              -1.2,
+              1.2
+            ],
+            "erosion": [
+              -1.2,
+              1.2
+            ],
+            "depth": [
+              -1.2,
+              1.2
+            ],
+            "weirdness": [
+              -1.2,
+              1.2
+            ],
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "multiverse:glimmer_depths",
+          "parameters": {
+            "temperature": [
+              0.4,
+              1
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "continentalness": [
+              -1.2,
+              1.2
+            ],
+            "erosion": [
+              -1.2,
+              1.2
+            ],
+            "depth": [
+              -1.2,
+              1.2
+            ],
+            "weirdness": [
+              -1.2,
+              1.2
+            ],
+            "offset": 0.0
+          }
+        }
+      ]
+    }
+  }
+}

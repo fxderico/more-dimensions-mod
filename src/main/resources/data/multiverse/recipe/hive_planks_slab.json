@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": "multiverse:hive_planks"
+  },
+  "result": {
+    "id": "multiverse:hive_planks_slab",
+    "count": 6
+  }
+}

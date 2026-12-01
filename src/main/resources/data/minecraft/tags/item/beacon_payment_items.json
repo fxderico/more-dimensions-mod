@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:copper_ingot",
+    "multiverse:zenith_gem",
+    "multiverse:amber",
+    "multiverse:cinder_shard",
+    "multiverse:spore_shard",
+    "multiverse:echo_fragment",
+    "multiverse:frost_shard",
+    "multiverse:prism_shard",
+    "multiverse:gloop_ball"
+  ]
+}

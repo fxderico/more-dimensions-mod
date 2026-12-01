@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": "multiverse:cloudstone"
+  },
+  "result": {
+    "id": "multiverse:cloudstone_stairs",
+    "count": 4
+  }
+}

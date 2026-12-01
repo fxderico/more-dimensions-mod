@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": "multiverse:froststone"
+  },
+  "result": {
+    "id": "multiverse:glacier_bricks",
+    "count": 4
+  }
+}

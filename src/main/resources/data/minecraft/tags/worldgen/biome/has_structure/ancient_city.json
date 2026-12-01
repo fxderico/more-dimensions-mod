@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "multiverse:sculk_depths",
+    "multiverse:echo_caverns",
+    "multiverse:warden_barrens"
+  ]
+}

@@ -1,0 +1,272 @@
+{
+ "texture": [
+  64,
+  64
+ ],
+ "parts": [
+  {
+   "name": "body",
+   "parent": null,
+   "pivot": [
+    0,
+    6,
+    0
+   ],
+   "box": [
+    -4,
+    -10,
+    -2,
+    8,
+    18,
+    4
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "anim": [],
+   "mirror": false
+  },
+  {
+   "name": "head",
+   "parent": "body",
+   "pivot": [
+    0,
+    -4,
+    0
+   ],
+   "box": [
+    -3,
+    -8,
+    -3,
+    6,
+    8,
+    6
+   ],
+   "uv": [
+    24,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "anim": [
+    {
+     "type": "look"
+    }
+   ],
+   "mirror": false
+  },
+  {
+   "name": "horn_r",
+   "parent": "head",
+   "pivot": [
+    -2,
+    -12,
+    0
+   ],
+   "box": [
+    -1,
+    -5,
+    -1,
+    2,
+    5,
+    2
+   ],
+   "uv": [
+    48,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    -18
+   ],
+   "anim": [
+    {
+     "type": "look"
+    }
+   ],
+   "mirror": false
+  },
+  {
+   "name": "horn_l",
+   "parent": "head",
+   "pivot": [
+    2,
+    -12,
+    0
+   ],
+   "box": [
+    -1,
+    -5,
+    -1,
+    2,
+    5,
+    2
+   ],
+   "uv": [
+    56,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    18
+   ],
+   "anim": [
+    {
+     "type": "look"
+    }
+   ],
+   "mirror": false
+  },
+  {
+   "name": "arm_r",
+   "parent": "body",
+   "pivot": [
+    -5.5,
+    -2,
+    0
+   ],
+   "box": [
+    -1.5,
+    -1,
+    -1.5,
+    3,
+    25,
+    3
+   ],
+   "uv": [
+    0,
+    22
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "anim": [
+    {
+     "type": "swing",
+     "phase": 1,
+     "amp": 0.7,
+     "axis": "x"
+    }
+   ],
+   "mirror": false
+  },
+  {
+   "name": "arm_l",
+   "parent": "body",
+   "pivot": [
+    5.5,
+    -2,
+    0
+   ],
+   "box": [
+    -1.5,
+    -1,
+    -1.5,
+    3,
+    25,
+    3
+   ],
+   "uv": [
+    12,
+    22
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "anim": [
+    {
+     "type": "swing",
+     "phase": 0,
+     "amp": 0.7,
+     "axis": "x"
+    }
+   ],
+   "mirror": false
+  },
+  {
+   "name": "leg_r",
+   "parent": "body",
+   "pivot": [
+    -2,
+    14,
+    0
+   ],
+   "box": [
+    -1.5,
+    0,
+    -1.5,
+    3,
+    10,
+    3
+   ],
+   "uv": [
+    24,
+    22
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "anim": [
+    {
+     "type": "swing",
+     "phase": 0,
+     "amp": 1.0,
+     "axis": "x"
+    }
+   ],
+   "mirror": false
+  },
+  {
+   "name": "leg_l",
+   "parent": "body",
+   "pivot": [
+    2,
+    14,
+    0
+   ],
+   "box": [
+    -1.5,
+    0,
+    -1.5,
+    3,
+    10,
+    3
+   ],
+   "uv": [
+    36,
+    22
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "anim": [
+    {
+     "type": "swing",
+     "phase": 1,
+     "amp": 1.0,
+     "axis": "x"
+    }
+   ],
+   "mirror": false
+  }
+ ]
+}

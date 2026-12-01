@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "multiverse:block/honey_stone",
+    "side": "multiverse:block/honey_stone",
+    "top": "multiverse:block/honey_stone"
+  }
+}

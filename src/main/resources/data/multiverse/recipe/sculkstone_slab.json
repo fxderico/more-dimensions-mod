@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": "multiverse:sculkstone"
+  },
+  "result": {
+    "id": "multiverse:sculkstone_slab",
+    "count": 6
+  }
+}

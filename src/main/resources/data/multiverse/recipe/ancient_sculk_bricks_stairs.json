@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": "multiverse:ancient_sculk_bricks"
+  },
+  "result": {
+    "id": "multiverse:ancient_sculk_bricks_stairs",
+    "count": 4
+  }
+}

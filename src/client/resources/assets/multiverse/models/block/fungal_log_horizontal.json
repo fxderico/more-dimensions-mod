@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "end": "multiverse:block/fungal_log_top",
+    "side": "multiverse:block/fungal_log"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "multiverse:block/polished_froststone",
+    "side": "multiverse:block/polished_froststone",
+    "top": "multiverse:block/polished_froststone"
+  }
+}

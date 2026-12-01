@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": "multiverse:glacier_bricks"
+  },
+  "result": {
+    "id": "multiverse:glacier_bricks_slab",
+    "count": 6
+  }
+}

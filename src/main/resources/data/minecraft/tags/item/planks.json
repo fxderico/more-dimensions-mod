@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "multiverse:azure_planks",
+    "multiverse:hive_planks",
+    "multiverse:fungal_planks",
+    "multiverse:frost_planks"
+  ]
+}

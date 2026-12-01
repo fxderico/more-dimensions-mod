@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "multiverse:zenith_ore",
+    "multiverse:amber_ore",
+    "multiverse:cinder_ore",
+    "multiverse:spore_crystals",
+    "multiverse:spore_ore",
+    "multiverse:echo_crystals",
+    "multiverse:echo_ore",
+    "multiverse:frozen_crystals",
+    "multiverse:frost_ore",
+    "multiverse:prism_crystals",
+    "multiverse:prism_ore",
+    "multiverse:gloop_ore"
+  ]
+}

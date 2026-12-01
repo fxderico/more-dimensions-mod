@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": "multiverse:frost_planks"
+  },
+  "result": {
+    "id": "multiverse:frost_planks_slab",
+    "count": 6
+  }
+}

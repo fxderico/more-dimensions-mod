@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "multiverse:cinder_block"
+  ],
+  "result": {
+    "id": "multiverse:cinder_shard",
+    "count": 9
+  }
+}

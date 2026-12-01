@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "multiverse:azure_log",
+    "multiverse:hive_log",
+    "multiverse:fungal_log",
+    "multiverse:frost_log"
+  ]
+}

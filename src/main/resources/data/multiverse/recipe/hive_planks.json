@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "multiverse:hive_log"
+  ],
+  "result": {
+    "id": "multiverse:hive_planks",
+    "count": 4
+  }
+}

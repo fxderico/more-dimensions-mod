@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": "multiverse:polished_sculkstone"
+  },
+  "result": {
+    "id": "multiverse:polished_sculkstone_stairs",
+    "count": 4
+  }
+}

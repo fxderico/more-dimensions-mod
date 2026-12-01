@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "multiverse:item/jelly_hopper_spawn_egg"
+  }
+}

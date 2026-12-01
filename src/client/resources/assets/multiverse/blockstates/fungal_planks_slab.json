@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "multiverse:block/fungal_planks_slab"
+    },
+    "type=top": {
+      "model": "multiverse:block/fungal_planks_slab_top"
+    },
+    "type=double": {
+      "model": "multiverse:block/fungal_planks"
+    }
+  }
+}

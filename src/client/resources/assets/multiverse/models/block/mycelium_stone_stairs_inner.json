@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "multiverse:block/mycelium_stone",
+    "side": "multiverse:block/mycelium_stone",
+    "top": "multiverse:block/mycelium_stone"
+  }
+}

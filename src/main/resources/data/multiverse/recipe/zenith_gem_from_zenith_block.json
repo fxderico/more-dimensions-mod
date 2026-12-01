@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "multiverse:zenith_block"
+  ],
+  "result": {
+    "id": "multiverse:zenith_gem",
+    "count": 9
+  }
+}

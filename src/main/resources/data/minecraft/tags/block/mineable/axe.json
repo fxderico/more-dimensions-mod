@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "multiverse:azure_log",
+    "multiverse:azure_planks",
+    "multiverse:azure_planks_stairs",
+    "multiverse:azure_planks_slab",
+    "multiverse:hive_log",
+    "multiverse:hive_planks",
+    "multiverse:hive_planks_stairs",
+    "multiverse:hive_planks_slab",
+    "multiverse:fungal_log",
+    "multiverse:fungal_planks",
+    "multiverse:fungal_planks_stairs",
+    "multiverse:fungal_planks_slab",
+    "multiverse:frost_log",
+    "multiverse:frost_planks",
+    "multiverse:frost_planks_stairs",
+    "multiverse:frost_planks_slab"
+  ]
+}

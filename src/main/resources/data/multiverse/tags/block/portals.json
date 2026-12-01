@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "multiverse:aether_portal",
+    "multiverse:honey_portal",
+    "multiverse:magma_portal",
+    "multiverse:mushroom_portal",
+    "multiverse:warden_portal",
+    "multiverse:frozen_portal",
+    "multiverse:crystal_portal",
+    "multiverse:slime_portal"
+  ]
+}

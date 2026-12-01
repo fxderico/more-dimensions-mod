@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "multiverse:block/frost_log_top",
+    "side": "multiverse:block/frost_log"
+  }
+}

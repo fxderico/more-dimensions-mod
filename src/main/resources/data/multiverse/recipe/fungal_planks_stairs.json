@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": "multiverse:fungal_planks"
+  },
+  "result": {
+    "id": "multiverse:fungal_planks_stairs",
+    "count": 4
+  }
+}

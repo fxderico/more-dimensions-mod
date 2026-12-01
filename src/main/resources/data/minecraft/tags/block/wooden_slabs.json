@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "multiverse:azure_planks_slab",
+    "multiverse:hive_planks_slab",
+    "multiverse:fungal_planks_slab",
+    "multiverse:froststone_slab",
+    "multiverse:frost_planks_slab",
+    "multiverse:polished_froststone_slab"
+  ]
+}

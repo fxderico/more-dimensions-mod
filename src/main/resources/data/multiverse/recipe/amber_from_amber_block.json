@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "multiverse:amber_block"
+  ],
+  "result": {
+    "id": "multiverse:amber",
+    "count": 9
+  }
+}

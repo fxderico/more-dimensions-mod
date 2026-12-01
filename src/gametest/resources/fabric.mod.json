@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "multiverse-gametest",
+  "version": "1.0.0",
+  "name": "Project: Multiverse client gametest",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-client-gametest": ["dev.fxderico.multiverse.gametest.MultiverseClientGameTest"]
+  },
+  "depends": {
+    "multiverse": "*",
+    "fabric-api": "*"
+  }
+}

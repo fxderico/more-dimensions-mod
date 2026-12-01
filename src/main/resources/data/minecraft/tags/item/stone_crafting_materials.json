@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "multiverse:cloudstone",
+    "multiverse:honey_stone",
+    "multiverse:magma_stone",
+    "multiverse:mycelium_stone",
+    "multiverse:sculkstone",
+    "multiverse:froststone",
+    "multiverse:prism_stone",
+    "multiverse:jelly_stone"
+  ]
+}

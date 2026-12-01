@@ -1,0 +1,313 @@
+{
+ "texture": [
+  64,
+  64
+ ],
+ "parts": [
+  {
+   "name": "skull",
+   "parent": null,
+   "pivot": [
+    0,
+    11,
+    0
+   ],
+   "box": [
+    -5,
+    -5,
+    -5,
+    10,
+    10,
+    10
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "anim": [
+    {
+     "type": "bob",
+     "amp": 1.4,
+     "speed": 0.1
+    }
+   ],
+   "mirror": false
+  },
+  {
+   "name": "jaw",
+   "parent": "skull",
+   "pivot": [
+    0,
+    16,
+    -1
+   ],
+   "box": [
+    -4,
+    0,
+    -4,
+    8,
+    2,
+    8
+   ],
+   "uv": [
+    0,
+    20
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "anim": [],
+   "mirror": false
+  },
+  {
+   "name": "crown",
+   "parent": "skull",
+   "pivot": [
+    0,
+    6,
+    0
+   ],
+   "box": [
+    -3,
+    -4,
+    -3,
+    6,
+    4,
+    6
+   ],
+   "uv": [
+    32,
+    20
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "anim": [],
+   "mirror": false
+  },
+  {
+   "name": "flame_a",
+   "parent": "skull",
+   "pivot": [
+    -3,
+    16,
+    -2
+   ],
+   "box": [
+    -2,
+    0,
+    -2,
+    4,
+    9,
+    4
+   ],
+   "uv": [
+    0,
+    30
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "anim": [
+    {
+     "type": "sway",
+     "amp": 0.22,
+     "speed": 0.12,
+     "phase": 0.0,
+     "axis": "x"
+    },
+    {
+     "type": "sway",
+     "amp": 0.18,
+     "speed": 0.1,
+     "phase": 1.1,
+     "axis": "z"
+    }
+   ],
+   "mirror": false
+  },
+  {
+   "name": "flame_b",
+   "parent": "skull",
+   "pivot": [
+    3,
+    16,
+    -2
+   ],
+   "box": [
+    -2,
+    0,
+    -2,
+    4,
+    9,
+    4
+   ],
+   "uv": [
+    16,
+    30
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "anim": [
+    {
+     "type": "sway",
+     "amp": 0.22,
+     "speed": 0.12,
+     "phase": 1.4,
+     "axis": "x"
+    },
+    {
+     "type": "sway",
+     "amp": 0.18,
+     "speed": 0.1,
+     "phase": 2.5,
+     "axis": "z"
+    }
+   ],
+   "mirror": false
+  },
+  {
+   "name": "flame_c",
+   "parent": "skull",
+   "pivot": [
+    -3,
+    16,
+    3
+   ],
+   "box": [
+    -2,
+    0,
+    -2,
+    4,
+    9,
+    4
+   ],
+   "uv": [
+    32,
+    30
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "anim": [
+    {
+     "type": "sway",
+     "amp": 0.22,
+     "speed": 0.12,
+     "phase": 2.8,
+     "axis": "x"
+    },
+    {
+     "type": "sway",
+     "amp": 0.18,
+     "speed": 0.1,
+     "phase": 3.9,
+     "axis": "z"
+    }
+   ],
+   "mirror": false
+  },
+  {
+   "name": "flame_d",
+   "parent": "skull",
+   "pivot": [
+    3,
+    16,
+    3
+   ],
+   "box": [
+    -2,
+    0,
+    -2,
+    4,
+    9,
+    4
+   ],
+   "uv": [
+    48,
+    30
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "anim": [
+    {
+     "type": "sway",
+     "amp": 0.22,
+     "speed": 0.12,
+     "phase": 4.2,
+     "axis": "x"
+    },
+    {
+     "type": "sway",
+     "amp": 0.18,
+     "speed": 0.1,
+     "phase": 5.300000000000001,
+     "axis": "z"
+    }
+   ],
+   "mirror": false
+  },
+  {
+   "name": "flame_e",
+   "parent": "skull",
+   "pivot": [
+    0,
+    16,
+    0
+   ],
+   "box": [
+    -2,
+    0,
+    -2,
+    4,
+    12,
+    4
+   ],
+   "uv": [
+    0,
+    43
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "anim": [
+    {
+     "type": "sway",
+     "amp": 0.22,
+     "speed": 0.12,
+     "phase": 5.6,
+     "axis": "x"
+    },
+    {
+     "type": "sway",
+     "amp": 0.18,
+     "speed": 0.1,
+     "phase": 6.699999999999999,
+     "axis": "z"
+    }
+   ],
+   "mirror": false
+  }
+ ]
+}

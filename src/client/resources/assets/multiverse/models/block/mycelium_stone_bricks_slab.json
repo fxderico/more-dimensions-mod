@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "multiverse:block/mycelium_stone_bricks",
+    "side": "multiverse:block/mycelium_stone_bricks",
+    "top": "multiverse:block/mycelium_stone_bricks"
+  }
+}
