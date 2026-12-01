@@ -358,6 +358,8 @@ def biome(bid, temp, down, sky=None, fog=None, water="#3f76e4", water_fog=None, 
          "temperature": temp}
     if temp_mod:
         d["temperature_modifier"] = temp_mod
+    if spawn_prob is None and sp["creature"]:
+        spawn_prob = 0.35  # creatures only appear while a chunk generates, so give them a fair chance
     if spawn_prob is not None:
         d["creature_spawn_probability"] = spawn_prob
     BIOMES[bid] = d
@@ -512,28 +514,27 @@ def define_biomes():
     biome("sky_meadow", 0.6, 0.4, sky="#8fd2ff", fog="#dff3ff", water="#5fc8ff", foliage="#6fe8a0", grass="#6fe8a0",
           music=SKY_MUSIC, features=ores("ore_zenith", "ore_sky_dirt", "ore_sunstone") + surf("azure_tree", "sky_flowers", "sky_grass"),
           spawners={"creature": [(mob("sky_moa"), 14, 2, 4)], "monster": [(mob("zephyr"), 20, 1, 2)]},
-          precip=False, carvers=[], particles=realm_ambient_particles("minecraft:end_rod", 0.0008))
+          precip=False, carvers=[], spawn_prob=0.45, particles=realm_ambient_particles("minecraft:end_rod", 0.0008))
     biome("golden_grove", 0.9, 0.4, sky="#a8dcff", fog="#fff3d0", water="#5fc8ff", foliage="#ffd54a", grass="#7ff0a8",
           music=SKY_MUSIC, features=ores("ore_zenith", "ore_sky_dirt", "ore_sunstone") + surf("golden_tree", "azure_tree", "sky_flowers", "sky_grass"),
           spawners={"creature": [(mob("sky_moa"), 14, 2, 4)], "monster": [(mob("zephyr"), 16, 1, 2)]},
-          precip=False, carvers=[], particles=realm_ambient_particles("minecraft:end_rod", 0.0012))
+          precip=False, carvers=[], spawn_prob=0.45, particles=realm_ambient_particles("minecraft:end_rod", 0.0012))
     biome("cloud_highlands", 0.2, 0.4, sky="#7ec0ff", fog="#f4fbff", water="#5fc8ff", foliage="#6fe8a0", grass="#8af0b0",
           music=SKY_MUSIC, features=ores("ore_zenith", "ore_sky_dirt", "ore_sunstone") + surf("azure_tree", "sky_grass"),
           spawners={"creature": [(mob("sky_moa"), 10, 1, 3)], "monster": [(mob("zephyr"), 28, 1, 3)]},
-          precip=False, carvers=[])
+          precip=False, carvers=[], spawn_prob=0.45)
 
     # ------------------------- Honey
-    honey_spawn = {"creature": [(mob("honey_golem"), 10, 1, 2), ("minecraft:bee", 12, 2, 4), (mob("nectar_wasp"), 8, 1, 3)],
-                   "monster": [("minecraft:spider", 20, 2, 3)], "ambient": [("minecraft:bat", 6, 4, 6)]}
+    honey_spawn = {"creature": [(mob("honey_golem"), 10, 1, 2), ("minecraft:bee", 12, 2, 4), (mob("nectar_wasp"), 8, 1, 3)]}
     hm = "minecraft:music.overworld.flower_forest"
     biome("nectar_meadows", 0.7, 0.6, sky="#ffd37a", fog="#f7bf55", water="#f0b030", water_fog="#6b4a08", foliage="#e8c030",
           grass="#d8b830", music=hm,
           features=[("lakes", "multiverse:honey_pool")] + ores("ore_amber", "ore_honeycomb", "ore_amber_block", "ore_hive_soil") +
-          surf("honey_flowers", "honey_grass", "hive_tree"), spawners=honey_spawn, spawn_prob=0.2)
+          surf("honey_flowers", "honey_grass", "hive_tree"), spawners=honey_spawn, spawn_prob=0.4)
     biome("hive_forest", 0.8, 0.8, sky="#ffcb6b", fog="#eeb040", water="#f0b030", water_fog="#6b4a08", foliage="#f0c840",
           grass="#d0b030", music=hm,
           features=ores("ore_amber", "ore_honeycomb", "ore_amber_block", "ore_hive_soil") + surf("hive_tree_dense", "honey_flowers", "honey_grass"),
-          spawners=honey_spawn)
+          spawners=honey_spawn, spawn_prob=0.4)
     biome("honeycomb_hills", 0.9, 0.3, sky="#ffdc8a", fog="#f8c860", water="#f0b030", water_fog="#6b4a08", foliage="#e0b828",
           grass="#d0a828", music=hm,
           features=[("lakes", "multiverse:honey_pool")] + ores("ore_amber", "ore_honeycomb", "ore_amber_block", "ore_hive_soil") + surf("honey_grass"),
@@ -556,8 +557,8 @@ def define_biomes():
               spawners=magma_spawn)
 
     # ------------------------- Mushroom
-    mush_spawn = {"monster": [(mob("sporeling"), 50, 2, 4), ("minecraft:spider", 10, 1, 2)],
-                  "creature": [("minecraft:mooshroom", 10, 3, 6), (mob("glow_stag"), 14, 2, 4)], "ambient": [("minecraft:bat", 8, 4, 6)]}
+    mush_spawn = {"monster": [(mob("sporeling"), 50, 2, 4)],
+                  "creature": [("minecraft:mooshroom", 10, 3, 6), (mob("glow_stag"), 14, 2, 4)]}
     mus = "minecraft:music.overworld.lush_caves"
     biome("spore_fields", 0.9, 1.0, sky="#c9a2ff", fog="#a07ad8", water="#b06aff", water_fog="#2a0a50", foliage="#c07aff",
           grass="#b06aff", music=mus, features=ores("ore_spore", "ore_glowcap") + surf("huge_mushrooms", "spore_shrooms", "spore_crystal_patch"),
@@ -570,7 +571,7 @@ def define_biomes():
           spawners=mush_spawn, particles=realm_ambient_particles("minecraft:glow", 0.002))
 
     # ------------------------- Warden
-    ward_spawn = {"monster": [(mob("sculk_stalker"), 60, 1, 3), ("minecraft:warden", 1, 1, 1), ("minecraft:enderman", 4, 1, 2)]}
+    ward_spawn = {"monster": [(mob("sculk_stalker"), 60, 1, 3), ("minecraft:warden", 2, 1, 1)]}
     wm = "minecraft:music.overworld.deep_dark"
     sculk_feats = ores("ore_echo", "ore_abyssal", "ore_sculk") + [
         ("underground_decoration", "minecraft:sculk_vein"), ("underground_decoration", "minecraft:sculk_patch_deep_dark"),
@@ -584,14 +585,13 @@ def define_biomes():
           features=sculk_feats, spawners=ward_spawn)
 
     # ------------------------- Frozen
-    frozen_spawn = {"monster": [(mob("frost_yeti"), 40, 1, 2), ("minecraft:stray", 30, 2, 4), ("minecraft:spider", 6, 1, 2)],
-                    "creature": [("minecraft:polar_bear", 6, 1, 2), ("minecraft:rabbit", 10, 2, 3), ("minecraft:wolf", 6, 2, 4)],
-                    "ambient": [("minecraft:bat", 4, 2, 4)]}
+    frozen_spawn = {"monster": [(mob("frost_yeti"), 40, 1, 2), ("minecraft:stray", 30, 2, 4)],
+                    "creature": [("minecraft:polar_bear", 4, 1, 2), ("minecraft:rabbit", 8, 2, 3), (mob("frost_hare"), 14, 2, 4)]}
     fm = "minecraft:music.overworld.frozen_peaks"
     frozen_common = ores("ore_frost", "ore_packed_ice", "ore_blue_ice") + [("top_layer_modification", "minecraft:freeze_top_layer")]
     biome("glacier_plains", -0.4, 0.5, sky="#bfe4ff", fog="#e8f6ff", water="#5ab8ff", water_fog="#0a3a5a", foliage="#d0f0ff",
           grass="#e0f6ff", music=fm, features=frozen_common[:-1] + surf("frost_tree", "frozen_crystal_patch") + frozen_common[-1:],
-          spawners=frozen_spawn, spawn_prob=0.1, particles=realm_ambient_particles("minecraft:snowflake", 0.001))
+          spawners=frozen_spawn, particles=realm_ambient_particles("minecraft:snowflake", 0.001))
     biome("frost_forest", -0.2, 0.6, sky="#b0d8f8", fog="#d8eefc", water="#5ab8ff", water_fog="#0a3a5a", foliage="#c8ecff",
           grass="#d8f2ff", music=fm, features=frozen_common[:-1] + surf("frost_tree_dense", "frozen_crystal_patch") + frozen_common[-1:],
           spawners=frozen_spawn, particles=realm_ambient_particles("minecraft:snowflake", 0.002))
@@ -600,8 +600,9 @@ def define_biomes():
           surf("frozen_crystal_patch") + frozen_common[-1:], spawners=frozen_spawn, particles=realm_ambient_particles("minecraft:snowflake", 0.003))
 
     # ------------------------- Crystal
-    cry_spawn = {"monster": [(mob("crystal_beetle"), 50, 2, 4), ("minecraft:spider", 10, 1, 2)],
-                 "ambient": [("minecraft:bat", 12, 4, 8)], "underground_water_creature": [("minecraft:glow_squid", 10, 4, 6)]}
+    cry_spawn = {"monster": [(mob("crystal_beetle"), 50, 2, 4)],
+                 "ambient": [(mob("prism_moth"), 10, 3, 6)],
+                 "underground_water_creature": [("minecraft:glow_squid", 10, 4, 6)]}
     cm = "minecraft:music.overworld.lush_caves"
     cry_feats = ores("ore_prism") + [("underground_decoration", "multiverse:prism_floor"),
                                      ("underground_decoration", "multiverse:prism_ceiling"),
@@ -617,8 +618,7 @@ def define_biomes():
 
     # ------------------------- Slime
     slime_spawn = {"monster": [(mob("jelly_hopper"), 50, 2, 4), ("minecraft:slime", 20, 2, 4)],
-                   "creature": [("minecraft:frog", 14, 2, 4)], "ambient": [("minecraft:bat", 4, 2, 4)],
-                   "water_creature": [("minecraft:squid", 6, 1, 3)]}
+                   "creature": [("minecraft:frog", 14, 2, 4)]}
     sm = "minecraft:music.overworld.swamp"
     slime_common = ores("ore_gloop", "ore_slime_block", "ore_gel_soil") + [("underground_decoration", "multiverse:gel_disk")]
     biome("gel_marsh", 0.8, 0.9, sky="#a8ff8a", fog="#7ee05c", water="#58ff62", water_fog="#0a4a10", foliage="#7cf050", grass="#7cff50",

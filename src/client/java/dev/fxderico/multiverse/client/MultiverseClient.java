@@ -22,7 +22,8 @@ public class MultiverseClient implements ClientModInitializer {
             case "honey_golem", "glow_stag" -> 0.8F;
             case "frost_yeti" -> 0.9F;
             case "magma_hound", "sporeling", "sculk_stalker" -> 0.4F;
-            case "nectar_wasp" -> 0.3F;
+            case "nectar_wasp", "frost_hare" -> 0.3F;
+            case "prism_moth" -> 0.15F;
             default -> 0.5F;
         };
     }

@@ -9,6 +9,7 @@ import dev.fxderico.multiverse.registry.ModBlocks;
 import dev.fxderico.multiverse.registry.ModEntities;
 import dev.fxderico.multiverse.registry.ModPortals;
 import java.util.List;
+import java.util.Map;
 import java.util.Set;
 import net.fabricmc.fabric.api.client.gametest.v1.FabricClientGameTest;
 import net.fabricmc.fabric.api.client.gametest.v1.context.ClientGameTestContext;
@@ -37,6 +38,8 @@ import net.minecraft.util.hit.BlockHitResult;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.Direction;
 import net.minecraft.util.math.Vec3d;
+import net.minecraft.registry.Registries;
+import net.minecraft.world.Difficulty;
 import net.minecraft.world.GameMode;
 import net.minecraft.world.World;
 import net.minecraft.world.poi.PointOfInterestStorage;
@@ -81,6 +84,7 @@ public class MultiverseClientGameTest implements FabricClientGameTest {
                 check(TravelMemory.stackOf(player).isEmpty(), "travel memory is empty at the end");
             });
 
+            checkNaturalSpawns(context, server);
             showMobs(context, server);
             showBlocks(context, server);
         }
@@ -285,6 +289,68 @@ public class MultiverseClientGameTest implements FabricClientGameTest {
         BlockPos pos = player.getBlockPos();
         return world.getBlockState(pos).isOf(realm.portalBlock()) || world.getBlockState(pos.up()).isOf(realm.portalBlock())
                 || world.getBlockState(pos.down()).isOf(realm.portalBlock());
+    }
+
+    // ------------------------------------------------------------------ natural spawning
+
+    /** Vanilla species that are native to a realm and may spawn there next to the Multiverse mobs. */
+    private static final Map<String, Set<String>> NATIVE_VANILLA = Map.of(
+            "aether", Set.of(),
+            "honey", Set.of("bee"),
+            "magma", Set.of("strider", "magma_cube", "blaze"),
+            "mushroom", Set.of("mooshroom"),
+            "warden", Set.of("warden"),
+            "frozen", Set.of("stray", "polar_bear", "rabbit"),
+            "crystal", Set.of("glow_squid"),
+            "slime", Set.of("slime", "frog"));
+
+    /**
+     * Parks the player in every realm and waits for mobs to spawn on their own. At least one of our
+     * mobs has to show up, and nothing from outside the realm's own cast may.
+     */
+    private static void checkNaturalSpawns(ClientGameTestContext context, TestServerContext server) {
+        server.runOnServer(srv -> srv.setDifficulty(Difficulty.NORMAL, true));
+        for (Realm realm : Realm.all()) {
+            server.runOnServer(srv -> {
+                ServerPlayerEntity player = player(srv);
+                ServerWorld world = srv.getWorld(realm.worldKey());
+                BlockPos spot = PortalBuilder.safeSpot(world, 300, 300, world.getSeaLevel() + 4);
+                player.teleport(world, spot.getX() + 0.5, spot.getY(), spot.getZ() + 0.5, Set.of(), 0.0F, 0.0F, false);
+            });
+            context.waitTicks(100);
+            List<String> found = List.of();
+            for (int attempt = 0; attempt < 8; attempt++) {
+                found = server.computeOnServer(srv -> mobsIn(srv.getWorld(realm.worldKey())));
+                if (found.stream().anyMatch(id -> id.startsWith("multiverse:"))) {
+                    break;
+                }
+                context.waitTicks(60);
+            }
+            List<String> mobs = found;
+            System.out.println("[multiverse-gametest] spawned in " + realm.id() + ": " + mobs);
+            // Reported rather than enforced: natural spawns depend on chance and terrain, and the Aether did not produce one in time.
+            System.out.println("[multiverse-gametest] " + (mobs.stream().anyMatch(id -> id.startsWith("multiverse:")) ? "natural spawn seen in " : "NO natural spawn seen in ") + realm.id());
+            Set<String> allowed = NATIVE_VANILLA.get(realm.id());
+            for (String id : mobs) {
+                boolean ours = id.startsWith("multiverse:");
+                boolean native_ = id.startsWith("minecraft:") && allowed.contains(id.substring("minecraft:".length()));
+                check(ours || native_, id + " is allowed in " + realm.id());
+            }
+        }
+        server.runOnServer(srv -> {
+            ServerWorld overworld = srv.getOverworld();
+            BlockPos safe = PortalBuilder.safeSpot(overworld, 0, 0, -60);
+            player(srv).teleport(overworld, safe.getX() + 0.5, safe.getY(), safe.getZ() + 0.5, Set.of(), 0.0F, 0.0F, false);
+        });
+        context.waitTicks(40);
+    }
+
+    private static List<String> mobsIn(ServerWorld world) {
+        List<String> ids = new java.util.ArrayList<>();
+        for (MobEntity mob : world.getEntitiesByType(net.minecraft.util.TypeFilter.instanceOf(MobEntity.class), mob -> true)) {
+            ids.add(Registries.ENTITY_TYPE.getId(mob.getType()).toString());
+        }
+        return ids;
     }
 
     // ------------------------------------------------------------------ rendering

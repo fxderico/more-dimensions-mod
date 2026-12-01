@@ -91,5 +91,6 @@
     "water_ambient": [],
     "misc": []
   },
-  "temperature": 2.0
+  "temperature": 2.0,
+  "creature_spawn_probability": 0.35
 }

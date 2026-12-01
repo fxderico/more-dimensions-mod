@@ -47,14 +47,7 @@
   "has_precipitation": true,
   "spawn_costs": {},
   "spawners": {
-    "monster": [
-      {
-        "type": "minecraft:spider",
-        "weight": 20,
-        "minCount": 2,
-        "maxCount": 3
-      }
-    ],
+    "monster": [],
     "creature": [
       {
         "type": "multiverse:honey_golem",
@@ -75,19 +68,13 @@
         "maxCount": 3
       }
     ],
-    "ambient": [
-      {
-        "type": "minecraft:bat",
-        "weight": 6,
-        "minCount": 4,
-        "maxCount": 6
-      }
-    ],
+    "ambient": [],
     "axolotls": [],
     "underground_water_creature": [],
     "water_creature": [],
     "water_ambient": [],
     "misc": []
   },
-  "temperature": 0.8
+  "temperature": 0.8,
+  "creature_spawn_probability": 0.4
 }

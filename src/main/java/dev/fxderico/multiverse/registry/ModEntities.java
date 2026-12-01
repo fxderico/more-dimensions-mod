@@ -3,12 +3,14 @@ package dev.fxderico.multiverse.registry;
 import dev.fxderico.multiverse.Multiverse;
 import dev.fxderico.multiverse.entity.CrystalBeetleEntity;
 import dev.fxderico.multiverse.entity.EmberWraithEntity;
+import dev.fxderico.multiverse.entity.FrostHareEntity;
 import dev.fxderico.multiverse.entity.FrostYetiEntity;
 import dev.fxderico.multiverse.entity.GlowStagEntity;
 import dev.fxderico.multiverse.entity.HoneyGolemEntity;
 import dev.fxderico.multiverse.entity.JellyHopperEntity;
 import dev.fxderico.multiverse.entity.MagmaHoundEntity;
 import dev.fxderico.multiverse.entity.NectarWaspEntity;
+import dev.fxderico.multiverse.entity.PrismMothEntity;
 import dev.fxderico.multiverse.entity.SculkStalkerEntity;
 import dev.fxderico.multiverse.entity.SkyMoaEntity;
 import dev.fxderico.multiverse.entity.SporelingEntity;
@@ -69,12 +71,18 @@ public final class ModEntities {
                 GlowStagEntity.createAttributes());
         add("ember_wraith", EntityType.Builder.create(EmberWraithEntity::new, SpawnGroup.MONSTER).dimensions(1.0F, 1.2F).makeFireImmune().maxTrackingRange(12),
                 EmberWraithEntity.createAttributes());
+        add("prism_moth", EntityType.Builder.create(PrismMothEntity::new, SpawnGroup.AMBIENT).dimensions(0.6F, 0.5F).maxTrackingRange(8),
+                PrismMothEntity.createAttributes());
+        add("frost_hare", EntityType.Builder.create(FrostHareEntity::new, SpawnGroup.CREATURE).dimensions(0.5F, 0.55F).maxTrackingRange(8),
+                FrostHareEntity.createAttributes());
 
         restrict("sky_moa", SpawnLocationTypes.ON_GROUND, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, ModEntities::canSpawnOnGround);
         restrict("zephyr", SpawnLocationTypes.UNRESTRICTED, Heightmap.Type.MOTION_BLOCKING, ModEntities::canSpawnInAir);
         restrict("nectar_wasp", SpawnLocationTypes.ON_GROUND, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, ModEntities::canSpawnOnGround);
         restrict("glow_stag", SpawnLocationTypes.ON_GROUND, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, ModEntities::canSpawnOnGround);
         restrict("ember_wraith", SpawnLocationTypes.UNRESTRICTED, Heightmap.Type.MOTION_BLOCKING, ModEntities::canSpawnInAir);
+        restrict("prism_moth", SpawnLocationTypes.UNRESTRICTED, Heightmap.Type.MOTION_BLOCKING, ModEntities::canSpawnAmbient);
+        restrict("frost_hare", SpawnLocationTypes.ON_GROUND, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, ModEntities::canSpawnOnGround);
         restrict("honey_golem", SpawnLocationTypes.ON_GROUND, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, ModEntities::canSpawnOnGround);
         for (String hostile : new String[]{"magma_hound", "sporeling", "sculk_stalker", "frost_yeti", "crystal_beetle", "jelly_hopper"}) {
             restrict(hostile, SpawnLocationTypes.ON_GROUND, Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, ModEntities::canSpawnHostile);
@@ -114,6 +122,10 @@ public final class ModEntities {
 
     private static boolean canSpawnInAir(EntityType<? extends MobEntity> type, ServerWorldAccess world, SpawnReason reason, BlockPos pos, Random random) {
         return world.getDifficulty() != Difficulty.PEACEFUL && world.getBlockState(pos).isAir() && random.nextInt(3) == 0;
+    }
+
+    private static boolean canSpawnAmbient(EntityType<? extends MobEntity> type, ServerWorldAccess world, SpawnReason reason, BlockPos pos, Random random) {
+        return world.getBlockState(pos).isAir() && random.nextInt(2) == 0;
     }
 
     private static boolean canSpawnHostile(EntityType<? extends MobEntity> type, ServerWorldAccess world, SpawnReason reason, BlockPos pos, Random random) {

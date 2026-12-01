@@ -229,4 +229,6 @@ MOBS = [
     dict(id="nectar_wasp", name="Nectar Wasp", eggs=("#ffcf2e", "#2a1a05")),
     dict(id="glow_stag", name="Glow Stag", eggs=("#8a6a98", "#46e6c0")),
     dict(id="ember_wraith", name="Ember Wraith", eggs=("#2a2a30", "#ff7a1a")),
+    dict(id="prism_moth", name="Prism Moth", eggs=("#ffa8e8", "#7affd8")),
+    dict(id="frost_hare", name="Frost Hare", eggs=("#eaf6ff", "#58d8ff")),
 ]

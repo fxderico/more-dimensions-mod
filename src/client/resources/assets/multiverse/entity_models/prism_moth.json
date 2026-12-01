@@ -1,0 +1,202 @@
+{
+ "texture": [
+  64,
+  32
+ ],
+ "parts": [
+  {
+   "name": "body",
+   "parent": null,
+   "pivot": [
+    0,
+    14,
+    0
+   ],
+   "box": [
+    -1.5,
+    -1.5,
+    -4,
+    3,
+    3,
+    8
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "anim": [
+    {
+     "type": "bob",
+     "amp": 1.0,
+     "speed": 0.12
+    }
+   ],
+   "mirror": false
+  },
+  {
+   "name": "head",
+   "parent": "body",
+   "pivot": [
+    0,
+    14,
+    -4
+   ],
+   "box": [
+    -2,
+    -2,
+    -3,
+    4,
+    4,
+    3
+   ],
+   "uv": [
+    22,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "anim": [
+    {
+     "type": "look"
+    }
+   ],
+   "mirror": false
+  },
+  {
+   "name": "ant_r",
+   "parent": "head",
+   "pivot": [
+    -1,
+    12,
+    -7
+   ],
+   "box": [
+    -0.5,
+    -4,
+    -0.5,
+    1,
+    4,
+    1
+   ],
+   "uv": [
+    36,
+    0
+   ],
+   "rot": [
+    -30,
+    0,
+    -15
+   ],
+   "anim": [],
+   "mirror": false
+  },
+  {
+   "name": "ant_l",
+   "parent": "head",
+   "pivot": [
+    1,
+    12,
+    -7
+   ],
+   "box": [
+    -0.5,
+    -4,
+    -0.5,
+    1,
+    4,
+    1
+   ],
+   "uv": [
+    40,
+    0
+   ],
+   "rot": [
+    -30,
+    0,
+    15
+   ],
+   "anim": [],
+   "mirror": false
+  },
+  {
+   "name": "wing_r",
+   "parent": "body",
+   "pivot": [
+    -1.5,
+    12.5,
+    -1
+   ],
+   "box": [
+    -10,
+    0,
+    -4,
+    10,
+    1,
+    9
+   ],
+   "uv": [
+    0,
+    11
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "anim": [
+    {
+     "type": "flap",
+     "amp": 0.8,
+     "speed": 1.1,
+     "sign": -1.0,
+     "base": -0.15
+    }
+   ],
+   "mirror": false
+  },
+  {
+   "name": "wing_l",
+   "parent": "body",
+   "pivot": [
+    1.5,
+    12.5,
+    -1
+   ],
+   "box": [
+    0,
+    0,
+    -4,
+    10,
+    1,
+    9
+   ],
+   "uv": [
+    0,
+    21
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "anim": [
+    {
+     "type": "flap",
+     "amp": 0.8,
+     "speed": 1.1,
+     "sign": 1.0,
+     "base": 0.15
+    }
+   ],
+   "mirror": false
+  }
+ ]
+}

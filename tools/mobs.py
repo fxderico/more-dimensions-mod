@@ -219,6 +219,32 @@ SPECS["ember_wraith"] = dict(width=64, parts=[
 ])
 
 
+# ------------------------------------------------------------------ Prism Moth
+SPECS["prism_moth"] = dict(width=64, parts=[
+    P("body", (0, 14, 0), (-1.5, -1.5, -4, 3, 3, 8), "#ffe0f6", "#ffffff", "#c445a4", "crystal", anim=[bob(1.0, 0.12)]),
+    P("head", (0, 14, -4), (-2, -2, -3, 4, 4, 3), "#ffa8e8", "#ffe0f6", "#c445a4", parent="body", anim=[LOOK],
+      decor={"front": [(0, 1, 1, 2, "#2a0a24"), (3, 1, 1, 2, "#2a0a24")]}),
+    P("ant_r", (-1, 12, -7), (-0.5, -4, -0.5, 1, 4, 1), "#7affd8", "#d0fff0", "#2fb892", parent="head", rot=(-30, 0, -15)),
+    P("ant_l", (1, 12, -7), (-0.5, -4, -0.5, 1, 4, 1), "#7affd8", "#d0fff0", "#2fb892", parent="head", rot=(-30, 0, 15)),
+    P("wing_r", (-1.5, 12.5, -1), (-10, 0, -4, 10, 1, 9), "#ff7ad8", "#7affd8", "#c445a4", "crystal", parent="body", anim=[flap(0.8, 1.1, -1.0, -0.15)]),
+    P("wing_l", (1.5, 12.5, -1), (0, 0, -4, 10, 1, 9), "#ff7ad8", "#7affd8", "#c445a4", "crystal", parent="body", anim=[flap(0.8, 1.1, 1.0, 0.15)]),
+])
+
+# ------------------------------------------------------------------ Frost Hare
+SPECS["frost_hare"] = dict(width=64, parts=[
+    P("body", (0, 18, 0), (-3, -3, -5, 6, 6, 9), "#eaf6ff", "#ffffff", "#9fc4d8", "fur"),
+    P("hind_r", (-3, 19, 3), (-1.5, 0, -2, 3, 5, 5), "#d6ecf8", "#ffffff", "#8fb4c8", "fur", parent="body", anim=[swing(0, 1.4)]),
+    P("hind_l", (3, 19, 3), (-1.5, 0, -2, 3, 5, 5), "#d6ecf8", "#ffffff", "#8fb4c8", "fur", parent="body", anim=[swing(1, 1.4)]),
+    P("fore_r", (-2, 20, -4), (-1, 0, -1, 2, 4, 2), "#d6ecf8", "#ffffff", "#8fb4c8", parent="body", anim=[swing(1, 1.4)]),
+    P("fore_l", (2, 20, -4), (-1, 0, -1, 2, 4, 2), "#d6ecf8", "#ffffff", "#8fb4c8", parent="body", anim=[swing(0, 1.4)]),
+    P("head", (0, 16, -5), (-2.5, -2.5, -4, 5, 5, 5), "#f4fbff", "#ffffff", "#9fc4d8", "fur", parent="body", anim=[LOOK],
+      decor={"front": [(0, 1, 1, 1, "#0f2d44"), (4, 1, 1, 1, "#0f2d44"), (2, 3, 1, 1, "#58a8d0")]}),
+    P("ear_r", (-1.5, 13.5, -3), (-1, -6, -0.5, 2, 6, 1), "#eaf6ff", "#ffffff", "#58d8ff", parent="head", rot=(0, 0, -8), anim=[LOOK]),
+    P("ear_l", (1.5, 13.5, -3), (-1, -6, -0.5, 2, 6, 1), "#eaf6ff", "#ffffff", "#58d8ff", parent="head", rot=(0, 0, 8), anim=[LOOK]),
+    P("tail", (0, 17, 4), (-1.5, -1.5, 0, 3, 3, 2), "#ffffff", "#ffffff", "#c0dcec", "fur", parent="body"),
+])
+
+
 # ----------------------------------------------------------------------------
 def pack(spec):
     """Assign uv origins with a simple shelf packer. Returns height used."""

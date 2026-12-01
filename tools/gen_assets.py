@@ -98,6 +98,9 @@ def gen_block_textures():
             save(tb.pillar_top(i, base_texture(block_by_id(b["host"]))), tdir / f"{i}_top.png")
         else:
             save(base_texture(b), tdir / f"{i}.png")
+    vanilla = ASSETS.parent / "minecraft/textures/block"
+    save(tb.portal_frames("#8a2be2", "#e6b0ff"), vanilla / "nether_portal.png")
+    (vanilla / "nether_portal.png.mcmeta").write_text(json.dumps({"animation": {"frametime": 2, "interpolate": True}}) + "\n")
     for r in spec.REALMS:
         c1, c2 = r["portal"]
         sheet = tb.portal_frames(c1, c2)
@@ -382,6 +385,8 @@ def gen_loot():
     mob("nectar_wasp", [("minecraft:honeycomb", 0, 2, 0.8), (f"{NS}:amber", 0, 1, 0.3), ("minecraft:honey_bottle", 0, 1, 0.1)])
     mob("glow_stag", [("minecraft:leather", 0, 2, 1.0), (f"{NS}:spore_shard", 0, 2, 0.6), ("minecraft:glow_berries", 0, 2, 0.4)])
     mob("ember_wraith", [("minecraft:blaze_powder", 0, 2, 0.6), (f"{NS}:cinder_shard", 1, 3, 1.0), ("minecraft:coal", 0, 2, 0.5)])
+    mob("prism_moth", [(f"{NS}:prism_shard", 0, 1, 0.5), ("minecraft:glowstone_dust", 0, 2, 0.5)])
+    mob("frost_hare", [("minecraft:rabbit_hide", 0, 2, 0.8), ("minecraft:rabbit", 0, 1, 0.6), (f"{NS}:frost_shard", 0, 1, 0.2)])
     mob("jelly_hopper", [(f"{NS}:gloop_ball", 1, 2, 1.0), ("minecraft:slime_ball", 0, 1, 0.4)])
 
 
