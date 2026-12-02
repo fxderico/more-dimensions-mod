@@ -8,7 +8,7 @@ the Java loader converts it to a parent relative transform.
 import json
 import numpy as np
 
-from pixel import blank, put, noise_field, shade, mix, seed_of, to_image
+from pixel import blank, put, noise_field, shade, mix, seed_of, to_image, quantize
 
 
 def hx(h):
@@ -279,37 +279,25 @@ def faces(part):
 
 
 def style_pixel(style, base, alt, dark, n, x, y, w, h, rs):
-    t = n
-    if style == "plain":
-        return alt if t > 0.75 else dark if t < 0.15 else base
-    if style == "fur":
-        stripe = ((x * 3 + y * 7) % 5 == 0) and t > 0.4
-        return dark if (t < 0.2 or stripe and rs.rand() < 0.5) else alt if t > 0.7 else base
+    """Vanilla mobs are mostly flat colour with a few lighter and darker pixels, so keep the noise sparse."""
+    if style == "plain" or style == "cloud" or style == "jelly":
+        return alt if n > 0.86 else dark if n < 0.09 else base
+    if style == "fur" or style == "rock":
+        return dark if n < 0.14 else alt if n > 0.84 else base
     if style == "spots":
-        spot = (((x // 3) * 7 + (y // 3) * 5) % 4 == 0) and (x % 3 != 2 and y % 3 != 2)
-        return alt if spot else dark if t < 0.12 else base
+        spot = ((x // 3) * 7 + (y // 3) * 5) % 5 == 0 and x % 3 != 2 and y % 3 != 2
+        return alt if spot else dark if n < 0.08 else base
     if style == "bands":
-        band = (y // 2) % 2 == 0
-        return alt if band and t > 0.3 else dark if t < 0.15 else base
+        return alt if (y // 2) % 2 == 0 and n > 0.4 else base
     if style == "comb":
-        cx = (x + (3 if (y // 3) % 2 else 0)) % 6
-        cell_edge = cx == 0 or y % 3 == 0
-        return dark if cell_edge else alt if t > 0.72 else base
-    if style == "rock":
-        crack = t < 0.14
-        return dark if crack else alt if t > 0.8 else base
+        edge = (x + (3 if (y // 3) % 2 else 0)) % 6 == 0 or y % 3 == 0
+        return dark if edge and n < 0.6 else base
     if style == "ember":
-        return alt if t > 0.55 else dark if t < 0.2 else base
-    if style == "cloud":
-        return alt if t > 0.55 else dark if t < 0.15 else base
+        return alt if n > 0.62 else dark if n < 0.15 else base
     if style == "sculk":
-        vein = ((x * 5 + y * 3) % 11 == 0) and t > 0.5
-        return "#1fd6e0" if vein else dark if t < 0.18 else alt if t > 0.8 else base
+        return "#1fd6e0" if ((x * 5 + y * 3) % 13 == 0 and n > 0.6) else dark if n < 0.14 else base
     if style == "crystal":
-        facet = (x + y) % 5 == 0
-        return alt if facet else dark if t < 0.15 else base
-    if style == "jelly":
-        return alt if t > 0.68 else dark if t < 0.14 else base
+        return alt if (x + y) % 6 == 0 else dark if n < 0.1 else base
     return base
 
 
@@ -322,7 +310,7 @@ def paint(spec, height):
         n_full = noise_field(seed_of(part["name"]), w=48, h=48, octaves=((6, 0.5), (12, 0.3), (24, 0.2)))
         rs = np.random.RandomState(seed_of(part["name"] + "x"))
         for fname, (fx, fy, fw, fh) in faces(part).items():
-            shade_f = {"top": 1.12, "bottom": 0.7, "right": 0.88, "left": 0.88, "front": 1.0, "back": 0.92}[fname]
+            shade_f = {"top": 1.08, "bottom": 0.78, "right": 0.92, "left": 0.92, "front": 1.0, "back": 0.95}[fname]
             for yy in range(fh):
                 for xx in range(fw):
                     n = n_full[(yy * 3 + fx) % 48, (xx * 3 + fy) % 48]
@@ -346,4 +334,4 @@ def export_spec(mob_id, spec, model_dir, tex_dir):
     model_dir.mkdir(parents=True, exist_ok=True)
     tex_dir.mkdir(parents=True, exist_ok=True)
     (model_dir / f"{mob_id}.json").write_text(json.dumps(out, indent=1))
-    to_image(arr).save(tex_dir / f"{mob_id}.png")
+    to_image(quantize(arr, 14, 0.88)).save(tex_dir / f"{mob_id}.png")

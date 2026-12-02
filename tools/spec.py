@@ -234,7 +234,7 @@ def _ore_blocks():
     out = []
     for oid, name, _frame, _ore, color, _portal, _sky, _fog, _mobs in ORE_REALMS:
         stone = [_tint(g, color) for g in ("#7d7d7d", "#8c8c8c", "#9d9d9d", "#666666")]
-        out.append(dict(id=f"{oid}_stone", kind="stone", name=f"{oid.capitalize()} Stone", pal=stone, vein=ramp(color, "#ffffff"),
+        out.append(dict(id=f"{oid}_stone", kind="stone", name=f"{oid.capitalize()} Stone", pal=stone, vein=ramp(color, color),
                         realm=oid, slab=True))
         out.append(dict(id=f"{oid}_stone_bricks", kind="bricks", name=f"{oid.capitalize()} Stone Bricks",
                         pal=[_tint(g, color, 0.2) for g in ("#767676", "#858585", "#959595", "#606060")],

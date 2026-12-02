@@ -10,9 +10,29 @@ import numpy as np
 import spec
 import tex_blocks as tb
 import mobs
-from pixel import save, blank, put, shade, to_image
+from pixel import save as _save, blank, put, shade, to_image, quantize
 
 ROOT = Path(__file__).resolve().parent.parent
+
+# Colours per texture, measured from the vanilla textures: stone 4, planks 7, bricks 7, ores 9 to 10, glow blocks 8.
+PALETTE = {"stone": 7, "bricks": 7, "soil": 7, "grass": 7, "log": 7, "planks": 7, "polished": 7, "pillar": 7, "ore": 10,
+           "comb": 7, "gem": 8, "glow": 8, "lamp": 8, "leaves": 6, "cluster": 8}
+MUTE = {"stone": 0.82, "bricks": 0.82, "soil": 0.85, "grass": 0.9, "log": 0.85, "planks": 0.85, "polished": 0.82, "pillar": 0.82,
+        "ore": 0.85, "leaves": 0.9}
+
+
+def save(arr, path):
+    """Saves a block texture, squeezed into a vanilla sized palette. Glass and animated sheets keep their alpha untouched."""
+    stem = path.stem
+    for suffix in ("_top", "_side"):
+        if stem.endswith(suffix):
+            stem = stem[: -len(suffix)]
+    kind = next((b["kind"] for b in spec.BLOCKS if b["id"] == stem), None)
+    if kind in PALETTE and arr.shape[0] == 16:
+        arr = quantize(arr, PALETTE[kind], MUTE.get(kind, 1.0))
+    elif path.parent.name == "item" and arr.shape[0] == 16:
+        arr = quantize(arr, 8)
+    _save(arr, path)
 ASSETS = ROOT / "src/client/resources/assets/multiverse"
 DATA = ROOT / "src/main/resources/data/multiverse"
 MCDATA = ROOT / "src/main/resources/data/minecraft"

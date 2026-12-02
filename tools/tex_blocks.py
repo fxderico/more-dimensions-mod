@@ -8,7 +8,7 @@ from pixel import (blank, noise_field, paint_palette, put, fill_rect, shade, mix
 def stone(name, pal, vein=None):
     n = noise_field(seed_of(name), octaves=((3, 0.35), (6, 0.35), (16, 0.3)))
     rs = np.random.RandomState(seed_of(name + "dither"))
-    n = np.clip(n + (rs.rand(16, 16) - 0.5) * 0.28, 0, 1)
+    n = np.clip(n + (rs.rand(16, 16) - 0.5) * 0.14, 0, 1)
     arr = paint_palette(n, pal)
     for _ in range(8):
         x, y = rs.randint(0, 16, 2)
@@ -28,12 +28,12 @@ def stone(name, pal, vein=None):
 def _bevel(arr, x0, y0, w, h):
     for x in range(x0, x0 + w):
         c = tuple(arr[y0, x % 16][:3])
-        put(arr, x % 16, y0, mix(c, (255, 255, 255), 0.16))
+        put(arr, x % 16, y0, mix(c, (255, 255, 255), 0.08))
         c = tuple(arr[y0 + h - 1, x % 16][:3])
         put(arr, x % 16, y0 + h - 1, shade(c, 0.82))
     for y in range(y0, y0 + h):
         c = tuple(arr[y, x0 % 16][:3])
-        put(arr, x0 % 16, y, mix(c, (255, 255, 255), 0.08))
+        put(arr, x0 % 16, y, mix(c, (255, 255, 255), 0.04))
         c = tuple(arr[y, (x0 + w - 1) % 16][:3])
         put(arr, (x0 + w - 1) % 16, y, shade(c, 0.88))
 
@@ -515,9 +515,6 @@ def glass(name, pal):
                 put(arr, x, y, pal[0], 210)
             else:
                 put(arr, x, y, pal[1], 70)
-    for i in range(3, 9):
-        put(arr, i, 3 + (i - 3), pal[2], 200)
-        put(arr, i + 1, 3 + (i - 3), pal[2], 130)
-    for i in range(9, 12):
-        put(arr, i, i, pal[2], 160)
+    for (x, y) in ((3, 3), (4, 3), (3, 4), (5, 5), (6, 6)):
+        put(arr, x, y, pal[2], 190)
     return arr

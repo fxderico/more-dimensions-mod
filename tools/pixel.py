@@ -89,3 +89,16 @@ def from_ascii(rows, legend):
             if ch != "." and ch in legend:
                 arr[y, x] = (*legend[ch], 255)
     return arr
+
+
+def quantize(arr, colors, desaturate=1.0):
+    """Squeeze a texture into a vanilla sized palette (blocks use about 7 colours) and mute it a little."""
+    rgb = Image.fromarray(arr[..., :3], "RGB")
+    if desaturate != 1.0:
+        gray = np.array(rgb.convert("L"))[..., None].astype(float)
+        mixed = gray + (np.array(rgb).astype(float) - gray) * desaturate
+        rgb = Image.fromarray(np.clip(mixed, 0, 255).astype(np.uint8), "RGB")
+    q = np.array(rgb.quantize(colors=colors, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE).convert("RGB"))
+    out = arr.copy()
+    out[..., :3] = q
+    return out
